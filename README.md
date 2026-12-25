@@ -1,0 +1,63 @@
+# Psychocriminologie : comprendre le passage à l’acte
+
+Des repères sourcés pour prévenir, soigner et comprendre. 5 chapitres, 65 sources, 3 messages clés par chapitre.
+
+État : contrôle scientifique fait le 25 décembre 2026, voir `docs/controle-scientifique.md`. Les pages de droit n'ont pas encore été relues par un juriste : elles le disent.
+
+## Les messages clés
+
+### 1. La loi et les chiffres donnent des repères
+
+- La loi distingue contraventions, délits et crimes.
+- Les chiffres de police ne comptent que les faits connus.
+- Une enquête auprès des victimes éclaire une partie du reste.
+
+### 2. Plusieurs facteurs se combinent dans un passage à l’acte
+
+- Plusieurs facteurs se combinent, aucun ne suffit seul.
+- Chaque théorie éclaire une partie de la question.
+- Un facteur de risque n’est pas un destin.
+
+### 3. Trouble psychique et violence, un lien limité
+
+- La plupart des personnes avec un trouble psychique ne sont pas violentes.
+- Alcool et drogues augmentent nettement le risque.
+- Ces personnes sont aussi très exposées aux violences subies.
+
+### 4. Évaluer le risque avec prudence et prévenir
+
+- Un score aide à réfléchir, il ne prédit pas une personne.
+- Les preuves des programmes sont inégales.
+- Prévenir tôt et soutenir les victimes font partie du travail.
+
+### 5. Les idées reçues résistent mal aux études
+
+- Le portrait d’un auteur inconnu reste peu fiable.
+- Les meurtres en série sont rares, même s’ils marquent.
+- Aucun geste ne prouve un mensonge.
+
+## Voir le cours
+
+En ligne : https://thot586.github.io/comprendre-le-passage-a-l-acte/
+
+Ou ouvrir `index.html` dans un navigateur. La page est seule : elle n'a pas besoin d'internet.
+
+- Avancer : Espace, Entrée, flèche droite, Page suivante, ou le bouton. Au téléphone, glisser le doigt.
+- Reculer : Maj + Espace, flèche gauche, Page précédente.
+- Le menu en haut à gauche ouvre le plan. Un mot souligné montre son explication.
+- L'impression donne une version sur papier.
+
+## Modifier le cours
+
+Tout le contenu est dans `cours.json`. Python 3 suffit.
+
+```bash
+python3 outils/controle.py cours.json     # textes, sources et forme
+python3 outils/construire.py              # refait index.html
+node outils/regarde.js index.html /tmp/vues   # essai à 7 tailles d'écran, demande Playwright
+```
+
+## Auteur et licence
+
+Dr FENOHASINA T.J. Felicien, psychiatre. Licence CC BY-NC-SA 4.0 pour le texte : voir `LICENCE.md`.
+Les situations sont fictives. Ce cours informe. Il ne remplace ni un avis médical, ni un avis juridique.

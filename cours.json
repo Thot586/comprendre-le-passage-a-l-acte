@@ -1,0 +1,2579 @@
+{
+ "titre": "Psychocriminologie : comprendre le passage à l’acte",
+ "sous_titre": "Des repères sourcés pour prévenir, soigner et comprendre.",
+ "public": "Étudiants, professionnels de santé et du social, personnes concernées.",
+ "piece": "boussole",
+ "chapitres": [
+  {
+   "id": "reperes",
+   "titre": "La loi et les chiffres donnent des repères",
+   "piece": "balance",
+   "objectifs": [
+    "Distinguer une contravention, un délit et un crime.",
+    "Expliquer ce que comptent les chiffres de la police.",
+    "Citer une limite d’une enquête auprès des victimes."
+   ],
+   "vrai_faux": [
+    {
+     "affirmation": "Les chiffres de la police comptent toutes les infractions.",
+     "reponse": false,
+     "explication": "Ils comptent les faits enregistrés. Un fait jamais signalé n’y figure pas.",
+     "sources": [
+      "bilan2025"
+     ]
+    },
+    {
+     "affirmation": "Une contravention ne peut pas envoyer en prison.",
+     "reponse": true,
+     "explication": "Elle expose à une amende, pas à la prison.",
+     "sources": [
+      "sp_infractions"
+     ]
+    },
+    {
+     "affirmation": "La plupart des victimes de violences sexuelles portent plainte.",
+     "reponse": false,
+     "explication": "En 2024, 4 victimes sur 100 ont porté plainte. Ce chiffre de l’enquête VRS compte aussi le harcèlement sexuel.",
+     "sources": [
+      "vrs2025"
+     ]
+    }
+   ],
+   "cas": {
+    "situation": [
+     "Mme L., étudiante, lit un titre sur les violences sexuelles.",
+     "Les victimes enregistrées ont plus que doublé depuis 2016."
+    ],
+    "question": "Peut-elle conclure que les violences ont plus que doublé ?",
+    "suite": [
+     "Le chiffre vient des services de police et de gendarmerie.",
+     "La part des faits anciens a augmenté.",
+     "Un message en ligne affirme que la police compte tout."
+    ],
+    "issue": [
+     "Ce chiffre mesure des faits signalés puis enregistrés.",
+     "Des faits anciens signalés peuvent grossir le total.",
+     "Le message en ligne est faux : beaucoup de victimes se taisent."
+    ],
+    "incertain": [
+     "Ce chiffre seul ne donne pas la part d’une vraie hausse."
+    ]
+   },
+   "ecrans": [
+    {
+     "titre": "La déviance dépasse ce que la loi punit",
+     "texte": [
+      "La déviance est un écart à une règle sociale.",
+      "Tout écart n’est pas puni par la loi.",
+      "Ce sont les autres qui jugent un acte déviant.",
+      "Une infraction est un acte que la loi punit."
+     ],
+     "schema": {
+      "type": "comparaison",
+      "titre": "Deux notions différentes",
+      "colonnes": [
+       {
+        "titre": "Déviance",
+        "items": [
+         "Écart à une règle sociale",
+         "Pas toujours punie"
+        ]
+       },
+       {
+        "titre": "Infraction",
+        "items": [
+         "Acte interdit par la loi",
+         "Peine prévue"
+        ]
+       }
+      ]
+     },
+     "detail": {
+      "titre": "Les mots changent selon qui parle",
+      "texte": [
+       "Howard Becker écrit que la déviance n’est pas une qualité de l’acte.",
+       "Elle vient aussi de la façon dont les autres appliquent leurs règles.",
+       "Les statistiques françaises parlent de délinquance enregistrée. Elles visent surtout les crimes et les délits.",
+       "Pour aller plus loin, Catherine Blatier propose un manuel d’introduction à la psychocriminologie."
+      ]
+     },
+     "critique": {
+      "force": 2,
+      "texte": [
+       "La distinction entre déviance et infraction est largement partagée.",
+       "Le mot délinquance n’a pas le même sens partout. Précisez toujours la source."
+      ]
+     },
+     "sources": [
+      "becker_ou",
+      "bilan2025",
+      "sp_infractions",
+      "blatier2025"
+     ]
+    },
+    {
+     "titre": "La loi classe les infractions en trois niveaux",
+     "texte": [
+      "La contravention est la moins grave.",
+      "Le délit est plus grave, comme le vol.",
+      "Le crime est le plus grave, comme le meurtre."
+     ],
+     "schema": {
+      "type": "tableau",
+      "titre": "Gravité, peine et tribunal",
+      "entetes": [
+       "Niveau",
+       "Peine maximale",
+       "Tribunal"
+      ],
+      "lignes": [
+       [
+        "Contravention",
+        "Amende, sans prison",
+        "Tribunal de police"
+       ],
+       [
+        "Délit",
+        "Prison jusqu’à 10 ans",
+        "Tribunal correctionnel"
+       ],
+       [
+        "Crime",
+        "Prison de 15 ans à perpétuité",
+        "Cour d’assises ou criminelle"
+       ]
+      ]
+     },
+     "detail": {
+      "titre": "Montants des amendes et changement récent",
+      "texte": [
+       "Les contraventions ont 5 classes : 38, 150, 450, 750 et 1 500 €.",
+       "La 5e classe peut atteindre 3 000 € en cas de récidive.",
+       "Pour un délit, l’amende prévue peut atteindre 3 750 € ou plus.",
+       "La loi du 23 juillet 2026 permet aux cours criminelles de juger des faits en récidive."
+      ]
+     },
+     "critique": {
+      "force": 4,
+      "texte": [
+       "Ces règles viennent du code pénal. Les mineurs ont des tribunaux à part.",
+       "Ces montants peuvent changer : vérifiez le texte en vigueur."
+      ]
+     },
+     "sources": [
+      "sp_infractions",
+      "circ2026"
+     ]
+    },
+    {
+     "titre": "La police ne compte que les faits connus",
+     "texte": [
+      "Les chiffres officiels viennent de la police et de la gendarmerie.",
+      "Ils comptent les faits enregistrés par ces services.",
+      "Un fait jamais signalé n’apparaît pas.",
+      "En 2025, ces services ont compté 975 victimes d’homicide."
+     ],
+     "schema": {
+      "type": "etapes",
+      "titre": "Le chemin jusqu’au chiffre",
+      "items": [
+       {
+        "titre": "Un fait",
+        "texte": "Une infraction a lieu."
+       },
+       {
+        "titre": "Un signalement",
+        "texte": "Les services l’apprennent."
+       },
+       {
+        "titre": "Un enregistrement",
+        "texte": "Le fait est saisi."
+       },
+       {
+        "titre": "Un chiffre",
+        "texte": "Il entre dans les statistiques."
+       }
+      ]
+     },
+     "detail": {
+      "titre": "Ce qui fait bouger un chiffre sans nouveau crime",
+      "texte": [
+       "Le service statistique du ministère de l’Intérieur s’appelle le SSMSI.",
+       "Il explique que les chiffres reflètent aussi l’activité des services.",
+       "Des amendes pour usage de drogue sont appliquées depuis septembre 2020. Elles ont fait monter le nombre d’usagers mis en cause.",
+       "Ses indicateurs couvrent environ 87 crimes sur 100 et 74 délits hors route sur 100."
+      ]
+     },
+     "critique": {
+      "force": 4,
+      "texte": [
+       "C’est une statistique publique solide pour ce qu’elle mesure.",
+       "Elle ne mesure pas toute la délinquance."
+      ]
+     },
+     "sources": [
+      "bilan2025"
+     ]
+    },
+    {
+     "titre": "Une enquête interroge directement la population",
+     "texte": [
+      "Une enquête de victimation demande aux gens ce qu’ils ont subi.",
+      "En France, elle s’appelle Vécu et ressenti en matière de sécurité.",
+      "Son sigle est VRS.",
+      "Elle compte aussi les faits sans plainte."
+     ],
+     "schema": {
+      "type": "comparaison",
+      "titre": "Deux façons de compter",
+      "colonnes": [
+       {
+        "titre": "Chiffres de police",
+        "items": [
+         "Faits enregistrés",
+         "Liés aux signalements"
+        ]
+       },
+       {
+        "titre": "Enquête VRS",
+        "items": [
+         "Faits déclarés par les personnes",
+         "Plainte ou non"
+        ]
+       }
+      ]
+     },
+     "detail": {
+      "titre": "Qui répond à l’enquête VRS",
+      "texte": [
+       "Environ 200 000 personnes de 18 ans ou plus participent.",
+       "Elles vivent en logement ordinaire, en métropole, Martinique, Guadeloupe ou La Réunion.",
+       "Le rapport publié en octobre 2026 porte sur les faits de 2024.",
+       "Les séries de taux de plainte ont été révisées : comparez les éditions avec prudence."
+      ]
+     },
+     "critique": {
+      "force": 3,
+      "texte": [
+       "L’échantillon est très grand.",
+       "Il ne couvre ni les mineurs ni les personnes hors logement ordinaire.",
+       "Les réponses reposent sur ce que les personnes déclarent."
+      ]
+     },
+     "sources": [
+      "vrs2025"
+     ]
+    },
+    {
+     "titre": "Beaucoup de victimes ne portent pas plainte",
+     "texte": [
+      "Les faits inconnus des services forment le chiffre noir.",
+      "Sa taille change beaucoup selon le type de fait.",
+      "La honte n’est pas la seule raison possible.",
+      "Les violences sexuelles sont très rarement signalées par plainte."
+     ],
+     "schema": {
+      "type": "pour100",
+      "titre": "Plaintes pour violences sexuelles en 2024",
+      "n": 4,
+      "legende": "4 victimes sur 100 portent plainte, harcèlement compris",
+      "reste": "96 ne portent pas plainte"
+     },
+     "detail": {
+      "titre": "Des taux de plainte très différents",
+      "texte": [
+       "Ces taux concernent les faits de 2024.",
+       "Violences physiques : 21 victimes sur 100. Violences conjugales : 13 sur 100.",
+       "Cambriolages, tentatives comprises : 51 sur 100. Vol de voiture, tentatives comprises : 42 sur 100. Pour une voiture vraiment volée : 78 sur 100.",
+       "Arnaques : 18 sur 100. Violences sexuelles physiques : 8 sur 100."
+      ]
+     },
+     "critique": {
+      "force": 3,
+      "texte": [
+       "Les taux viennent d’une grande enquête officielle.",
+       "Ils dépendent des définitions de l’enquête.",
+       "Ils valent pour les adultes, pas pour les enfants."
+      ]
+     },
+     "sources": [
+      "vrs2025"
+     ]
+    },
+    {
+     "titre": "Une hausse des chiffres demande de la prudence",
+     "texte": [
+      "Les victimes de violences sexuelles enregistrées étaient 51 900 en 2016.",
+      "Elles étaient 132 100 en 2025.",
+      "Ce chiffre ne dit pas à lui seul pourquoi."
+     ],
+     "schema": {
+      "type": "reseau",
+      "titre": "Ce qui peut jouer sur un chiffre",
+      "centre": "Chiffre en hausse",
+      "autour": [
+       "Plus de faits",
+       "Plus de signalements",
+       "Faits anciens révélés",
+       "Activité des services"
+      ]
+     },
+     "detail": {
+      "titre": "La part des faits anciens a presque doublé",
+      "texte": [
+       "En 2016, 9 faits sexuels enregistrés sur 100 dataient de plus de 5 ans.",
+       "En 2025, cette part atteint 17 sur 100."
+      ]
+     },
+     "critique": {
+      "force": 3,
+      "texte": [
+       "La mesure est officielle.",
+       "La part de chaque cause reste difficile à séparer.",
+       "Police et enquête ne comptent pas les mêmes personnes."
+      ]
+     },
+     "sources": [
+      "bilan2025",
+      "interieur2026",
+      "vrs2025"
+     ]
+    }
+   ],
+   "messages": [
+    "La loi distingue contraventions, délits et crimes.",
+    "Les chiffres de police ne comptent que les faits connus.",
+    "Une enquête auprès des victimes éclaire une partie du reste."
+   ],
+   "quiz": [
+    {
+     "question": "Quelle infraction est la plus grave ?",
+     "choix": [
+      "La contravention",
+      "Le délit",
+      "Le crime"
+     ],
+     "bonne": 2,
+     "explication": "Le crime expose aux peines les plus lourdes.",
+     "sources": [
+      "sp_infractions"
+     ]
+    },
+    {
+     "question": "Qu’est-ce que le chiffre noir ?",
+     "choix": [
+      "Les faits inconnus des services",
+      "Les crimes commis la nuit",
+      "Le budget de la police"
+     ],
+     "bonne": 0,
+     "explication": "Ces faits n’apparaissent pas dans les chiffres de police.",
+     "sources": [
+      "bilan2025"
+     ]
+    },
+    {
+     "question": "Que recueille une enquête de victimation ?",
+     "choix": [
+      "Les jugements des tribunaux",
+      "Les faits subis et déclarés",
+      "Le nombre de prisons"
+     ],
+     "bonne": 1,
+     "explication": "Elle interroge directement la population.",
+     "sources": [
+      "vrs2025"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "causes",
+   "titre": "Plusieurs facteurs se combinent dans un passage à l’acte",
+   "piece": "rouages",
+   "objectifs": [
+    "Citer trois idées qui expliquent la délinquance.",
+    "Donner une limite pour chacune de ces idées.",
+    "Distinguer un facteur de risque d’une cause certaine."
+   ],
+   "vrai_faux": [
+    {
+     "affirmation": "La voie judiciaire formelle peut accroître la délinquance des mineurs.",
+     "reponse": true,
+     "explication": "Une méta-analyse d’essais contrôlés va dans ce sens.",
+     "sources": [
+      "petrosino2010"
+     ]
+    },
+    {
+     "affirmation": "Une disposition biologique décide seule du parcours d’une personne.",
+     "reponse": false,
+     "explication": "Selon le modèle biopsychosocial, les expériences de vie modifient le risque.",
+     "sources": [
+      "dodge2003"
+     ]
+    },
+    {
+     "affirmation": "Un enfant maltraité deviendra forcément violent.",
+     "reponse": false,
+     "explication": "La hausse du risque est modeste. Elle ne prédit pas une personne.",
+     "sources": [
+      "fitton2020"
+     ]
+    }
+   ],
+   "cas": {
+    "situation": [
+     "D., 15 ans, a commis un vol avec des camarades.",
+     "D. manque souvent le collège.",
+     "Ses parents viennent de se séparer."
+    ],
+    "question": "Le parcours futur de D. est-il déjà fixé ?",
+    "suite": [
+     "Aucun problème de conduite n’était connu avant 14 ans.",
+     "Un oncle a fait de la prison.",
+     "Sa famille parle de « mauvais sang »."
+    ],
+    "issue": [
+     "Un début à l’adolescence évoque souvent un parcours limité.",
+     "L’histoire de l’oncle ne permet aucune prédiction.",
+     "Le lien avec le collège et les adultes mérite un soutien."
+    ],
+    "incertain": [
+     "Personne ne peut connaître son parcours à l’avance."
+    ]
+   },
+   "ecrans": [
+    {
+     "titre": "Aucune cause unique n’explique un acte",
+     "texte": [
+      "Le modèle biopsychosocial réunit plusieurs familles de facteurs.",
+      "Le corps, l’histoire personnelle et le milieu agissent ensemble.",
+      "Leurs effets se modifient au fil du temps."
+     ],
+     "schema": {
+      "type": "reseau",
+      "titre": "Des influences liées entre elles",
+      "centre": "Une conduite",
+      "autour": [
+       "Dispositions biologiques",
+       "Histoire de vie",
+       "Parents",
+       "Amis",
+       "Institutions",
+       "Contexte social"
+      ]
+     },
+     "detail": {
+      "titre": "Le modèle de Dodge et Pettit",
+      "texte": [
+       "Des dispositions biologiques et des contextes exposent certains enfants dès le début de la vie.",
+       "Les relations avec les parents, les pairs et les institutions augmentent ou réduisent ce risque.",
+       "Les pensées et les émotions de l’enfant font le lien avec ses conduites."
+      ]
+     },
+     "critique": {
+      "force": 2,
+      "texte": [
+       "C’est un modèle appuyé sur une revue d’études.",
+       "Il porte sur des troubles de conduite durables à l’adolescence.",
+       "Il ne sert pas à prédire le geste d’une personne."
+      ]
+     },
+     "sources": [
+      "dodge2003"
+     ]
+    },
+    {
+     "titre": "Une partie des conduites s’apprend",
+     "texte": [
+      "Sutherland parle d’association différentielle.",
+      "Une personne apprend auprès de son entourage.",
+      "Elle y apprend aussi des façons de justifier un acte.",
+      "Akers ajoute le rôle des récompenses et des modèles."
+     ],
+     "schema": {
+      "type": "niveaux",
+      "titre": "Force des liens observés",
+      "items": [
+       {
+        "titre": "Imitation",
+        "texte": "Lien faible à modeste"
+       },
+       {
+        "titre": "Récompenses",
+        "texte": "Lien faible à modeste"
+       },
+       {
+        "titre": "Idées favorables au délit",
+        "texte": "Lien fort"
+       },
+       {
+        "titre": "Fréquentations délinquantes",
+        "texte": "Lien fort"
+       }
+      ]
+     },
+     "detail": {
+      "titre": "Ce que mesure la méta-analyse",
+      "texte": [
+       "Une méta-analyse combine les résultats de nombreuses études.",
+       "Pratt et ses collègues trouvent des liens forts avec les fréquentations et les attitudes.",
+       "Les liens avec le renforcement et l’imitation sont modestes au mieux."
+      ]
+     },
+     "critique": {
+      "force": 3,
+      "texte": [
+       "Les effets varient selon la méthode des études.",
+       "Un lien observé ne prouve pas une cause.",
+       "La plupart des données ne viennent pas de France."
+      ]
+     },
+     "sources": [
+      "akers2009",
+      "pratt2010"
+     ]
+    },
+    {
+     "titre": "Des tensions poussent, des liens retiennent",
+     "texte": [
+      "Agnew décrit des tensions : échec, perte, mauvais traitement.",
+      "Certaines personnes y répondent par un délit, d’autres non.",
+      "Hirschi s’intéresse à ce qui retient d’agir.",
+      "L’attachement aux parents va avec moins de délinquance."
+     ],
+     "schema": {
+      "type": "comparaison",
+      "titre": "Deux regards complémentaires",
+      "colonnes": [
+       {
+        "titre": "Tensions, selon Agnew",
+        "items": [
+         "But hors d’atteinte",
+         "Perte de ce qui compte",
+         "Traitement négatif subi"
+        ]
+       },
+       {
+        "titre": "Liens, selon Hirschi",
+        "items": [
+         "Attachement aux proches",
+         "Frein à la délinquance"
+        ]
+       }
+      ]
+     },
+     "detail": {
+      "titre": "Deux théories anciennes toujours discutées",
+      "texte": [
+       "Agnew publie sa théorie générale de la tension en 1992.",
+       "Il cherche aussi ce qui oriente vers une réponse délinquante ou non.",
+       "Hirschi publie sa théorie du lien social en 1969.",
+       "Le lien avec l’attachement aux parents est aujourd’hui bien établi."
+      ]
+     },
+     "critique": {
+      "force": 2,
+      "texte": [
+       "La tension est ici présentée par son auteur, pas par une synthèse.",
+       "La théorie de Hirschi a reçu beaucoup de critiques.",
+       "Un attachement fort n’empêche pas tout délit."
+      ]
+     },
+     "sources": [
+      "agnew1992",
+      "costello2020"
+     ]
+    },
+    {
+     "titre": "Une infraction demande aussi une occasion",
+     "texte": [
+      "La théorie des activités routinières regarde la situation.",
+      "Trois éléments se rencontrent au même moment et au même endroit.",
+      "Cohen et Felson proposent cette approche en 1979."
+     ],
+     "schema": {
+      "type": "comparaison",
+      "titre": "Les trois éléments réunis",
+      "colonnes": [
+       {
+        "titre": "Auteur motivé",
+        "items": [
+         "Une personne prête à agir"
+        ]
+       },
+       {
+        "titre": "Cible",
+        "items": [
+         "Un bien ou une personne"
+        ]
+       },
+       {
+        "titre": "Protection absente",
+        "items": [
+         "Personne pour empêcher l’acte"
+        ]
+       }
+      ]
+     },
+     "detail": {
+      "titre": "Agir sur les lieux",
+      "texte": [
+       "Une revue Campbell réunit 65 études sur la police dans les lieux les plus touchés.",
+       "L’effet sur la délinquance est faible mais réel.",
+       "La délinquance ne se déplace pas forcément à côté."
+      ]
+     },
+     "critique": {
+      "force": 3,
+      "texte": [
+       "La synthèse est solide, avec des essais tirés au sort.",
+       "Leur effet est plus faible que dans les autres études.",
+       "Elle n’explique pas pourquoi une personne est motivée."
+      ]
+     },
+     "sources": [
+      "cohen1979",
+      "braga2019"
+     ]
+    },
+    {
+     "titre": "L’étiquette de délinquant peut aggraver les choses",
+     "texte": [
+      "Howard Becker a étudié l’effet des étiquettes.",
+      "Une personne jugée déviante peut finir par s’y conformer.",
+      "Chez des mineurs, le tribunal n’a pas réduit la délinquance.",
+      "Une orientation vers un programme faisait mieux."
+     ],
+     "schema": {
+      "type": "comparaison",
+      "titre": "Chez des mineurs, deux voies comparées",
+      "colonnes": [
+       {
+        "titre": "Voie judiciaire formelle",
+        "items": [
+         "Aucune baisse observée",
+         "Plus de délits en moyenne"
+        ]
+       },
+       {
+        "titre": "Orientation hors tribunal",
+        "items": [
+         "Moins de délits ensuite",
+         "Meilleure que la voie formelle"
+        ]
+       }
+      ]
+     },
+     "detail": {
+      "titre": "Ce que montrent les comparaisons",
+      "texte": [
+       "Petrosino réunit 29 essais contrôlés avec 7 304 mineurs.",
+       "La voie judiciaire formelle ne montre aucun effet protecteur.",
+       "En Floride, 95 919 personnes reconnues coupables et mises à l’épreuve ont été comparées.",
+       "Le juge pouvait ne pas inscrire de condamnation officielle. Les personnes avec cette condamnation récidivaient davantage en 2 ans.",
+       "Une autre étude relie l’intervention judiciaire aux fréquentations délinquantes."
+      ]
+     },
+     "critique": {
+      "force": 3,
+      "texte": [
+       "Les essais sont anciens et surtout faits aux États-Unis.",
+       "La justice des mineurs en France a ses propres règles.",
+       "Ne pas étiqueter ne veut pas dire ne rien faire."
+      ]
+     },
+     "sources": [
+      "becker_ou",
+      "petrosino2010",
+      "chiricos2007",
+      "bernburg2006"
+     ]
+    },
+    {
+     "titre": "Beaucoup de conduites s’arrêtent après l’adolescence",
+     "texte": [
+      "Moffitt décrit deux parcours.",
+      "Le premier se limite à l’adolescence et il est fréquent.",
+      "Le second commence dans l’enfance et dure.",
+      "Ce second parcours est rare."
+     ],
+     "schema": {
+      "type": "comparaison",
+      "titre": "Deux parcours décrits par Moffitt",
+      "colonnes": [
+       {
+        "titre": "Limité à l’adolescence",
+        "items": [
+         "Fréquent",
+         "Début à l’adolescence",
+         "Arrêt le plus souvent"
+        ]
+       },
+       {
+        "titre": "Persistant",
+        "items": [
+         "Rare",
+         "Début dès l’enfance",
+         "Poursuite à l’âge adulte"
+        ]
+       }
+      ]
+     },
+     "detail": {
+      "titre": "Deux explications différentes",
+      "texte": [
+       "Le parcours persistant associerait difficultés neuropsychologiques et milieux défavorables.",
+       "Le parcours limité serait lié à l’écart entre maturité du corps et statut social.",
+       "En 2018, Moffitt juge que ce modèle résiste à l’examen des études."
+      ]
+     },
+     "critique": {
+      "force": 2,
+      "texte": [
+       "Le bilan de 2018 est écrit par Moffitt, qui a proposé la théorie.",
+       "Les données portent surtout sur des garçons et des hommes.",
+       "Les deux parcours sont des repères, pas des diagnostics."
+      ]
+     },
+     "sources": [
+      "moffitt1993",
+      "moffitt2018"
+     ]
+    },
+    {
+     "titre": "Une enfance difficile n’écrit pas l’avenir",
+     "texte": [
+      "L’adversité dans l’enfance augmente certains risques.",
+      "La maltraitance augmente modestement le risque de violence.",
+      "Un facteur de risque n’est pas un destin."
+     ],
+     "schema": {
+      "type": "comparaison",
+      "titre": "Lire un facteur de risque",
+      "colonnes": [
+       {
+        "titre": "Il dit",
+        "items": [
+         "Une probabilité plus élevée",
+         "Pour un groupe"
+        ]
+       },
+       {
+        "titre": "Il ne dit pas",
+        "items": [
+         "Ce que fera une personne",
+         "Que tout est joué"
+        ]
+       }
+      ]
+     },
+     "detail": {
+      "titre": "Des chiffres qui varient selon les études",
+      "texte": [
+       "Fitton réunit des études qui mesurent la maltraitance avant la violence.",
+       "Sur 39 271 personnes, le rapport des cotes est de 1,8.",
+       "Hughes compare au moins 4 adversités à aucune, chez des adultes.",
+       "Le rapport des cotes dépasse 7 pour les violences entre personnes et contre soi."
+      ]
+     },
+     "critique": {
+      "force": 3,
+      "texte": [
+       "Deux méta-analyses concordent sur le sens du lien.",
+       "Elles divergent beaucoup sur sa taille.",
+       "Les définitions et les méthodes ne sont pas les mêmes."
+      ]
+     },
+     "sources": [
+      "fitton2020",
+      "hughes2017"
+     ]
+    }
+   ],
+   "messages": [
+    "Plusieurs facteurs se combinent, aucun ne suffit seul.",
+    "Chaque théorie éclaire une partie de la question.",
+    "Un facteur de risque n’est pas un destin."
+   ],
+   "quiz": [
+    {
+     "question": "Selon la méta-analyse de Pratt, quel lien est fort ?",
+     "choix": [
+      "La simple imitation",
+      "Les fréquentations délinquantes",
+      "Les récompenses reçues"
+     ],
+     "bonne": 1,
+     "explication": "Les fréquentations et les attitudes ressortent nettement.",
+     "sources": [
+      "pratt2010"
+     ]
+    },
+    {
+     "question": "Que réunit la théorie des activités routinières ?",
+     "choix": [
+      "Auteur motivé, cible, aucune protection",
+      "Gène, famille, école",
+      "Police, juge, prison"
+     ],
+     "bonne": 0,
+     "explication": "La situation permet ou non le passage à l’acte.",
+     "sources": [
+      "cohen1979"
+     ]
+    },
+    {
+     "question": "Chez Moffitt, quel parcours est le plus fréquent ?",
+     "choix": [
+      "Persistant dès l’enfance",
+      "Jamais aucune infraction",
+      "Limité à l’adolescence"
+     ],
+     "bonne": 2,
+     "explication": "Le parcours persistant est décrit comme rare.",
+     "sources": [
+      "moffitt2018"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "troubles",
+   "titre": "Trouble psychique et violence, un lien limité",
+   "piece": "boussole",
+   "objectifs": [
+    "Distinguer un risque relatif et un risque absolu.",
+    "Citer le rôle de l’alcool et des drogues.",
+    "Expliquer l’abolition et l’altération du discernement."
+   ],
+   "vrai_faux": [
+    {
+     "affirmation": "Les troubles psychiques expliquent la majorité des violences.",
+     "reponse": false,
+     "explication": "Les personnes concernées commettent 3 à 5 actes violents sur 100. C’est l’estimation de la HAS.",
+     "sources": [
+      "has2011"
+     ]
+    },
+    {
+     "affirmation": "Un discernement altéré supprime toute peine.",
+     "reponse": false,
+     "explication": "La personne reste punissable. La prison prévue est en principe réduite.",
+     "sources": [
+      "cp1221",
+      "circ2014"
+     ]
+    },
+    {
+     "affirmation": "Les personnes avec une psychose sont plus souvent victimes de violences.",
+     "reponse": true,
+     "explication": "Les études trouvent un risque nettement plus élevé qu’en population générale.",
+     "sources": [
+      "devries2019"
+     ]
+    }
+   ],
+   "cas": {
+    "situation": [
+     "M. R. vit avec une schizophrénie.",
+     "Des voisins le trouvent inquiétant.",
+     "Il parle seul dans l’escalier."
+    ],
+    "question": "M. R. est-il dangereux ?",
+    "suite": [
+     "Il a été insulté et volé le mois dernier.",
+     "Il a arrêté son traitement et boit davantage.",
+     "Un voisin dit : « Ces gens finissent toujours violents. »"
+    ],
+    "issue": [
+     "Parler seul n’est pas un acte violent.",
+     "L’arrêt des soins et l’alcool justifient une aide rapide.",
+     "M. R. a aussi besoin de protection.",
+     "Prévenez son équipe de soins. En cas d’urgence médicale, appelez le 15. En cas de danger immédiat, appelez le 17 ou le 112."
+    ],
+    "incertain": [
+     "Personne ne peut prédire avec certitude son comportement."
+    ]
+   },
+   "ecrans": [
+    {
+     "titre": "La grande majorité des violences vient d’ailleurs",
+     "texte": [
+      "La Haute Autorité de santé, la HAS, a examiné cette question.",
+      "Elle attribue peu de violences aux troubles psychiques.",
+      "Une étude suédoise obtient un résultat du même ordre."
+     ],
+     "schema": {
+      "type": "pour100",
+      "titre": "Crimes violents en Suède",
+      "n": 5,
+      "legende": "5 crimes violents sur 100 liés aux psychoses",
+      "reste": "95 sans ce lien"
+     },
+     "detail": {
+      "titre": "Deux estimations et leurs limites",
+      "texte": [
+       "La HAS donne une estimation : 3 à 5 actes violents sur 100. Ils viendraient de personnes avec un trouble mental.",
+       "En Suède, 98 082 personnes hospitalisées pour psychose ont été suivies.",
+       "La part des crimes violents qui leur est attribuable atteint 5,2 sur 100.",
+       "Cette part varie avec l’âge et le sexe."
+      ]
+     },
+     "critique": {
+      "force": 3,
+      "texte": [
+       "La Suède dispose de registres très complets.",
+       "L’estimation porte sur des personnes déjà hospitalisées.",
+       "La synthèse de la HAS date de 2011."
+      ]
+     },
+     "sources": [
+      "has2011",
+      "grann2006"
+     ]
+    },
+    {
+     "titre": "Le risque augmente, mais la plupart restent non violents",
+     "texte": [
+      "Avec une schizophrénie, le risque de violence est plus élevé.",
+      "La plupart des personnes concernées ne commettent pas de violence.",
+      "Regardez toujours le risque absolu."
+     ],
+     "schema": {
+      "type": "comparaison",
+      "titre": "Risque sur 35 ans, études de registres",
+      "colonnes": [
+       {
+        "titre": "Hommes avec schizophrénie",
+        "items": [
+         "Moins de 25 sur 100",
+         "Au moins 75 sans violence enregistrée"
+        ]
+       },
+       {
+        "titre": "Femmes avec schizophrénie",
+        "items": [
+         "Moins de 5 sur 100",
+         "Au moins 95 sans violence enregistrée"
+        ]
+       }
+      ]
+     },
+     "detail": {
+      "titre": "Risque relatif et risque absolu",
+      "texte": [
+       "Le risque relatif compare deux groupes. Le risque absolu compte les personnes concernées.",
+       "Whiting réunit 24 études de 15 pays, avec 51 309 personnes.",
+       "Le rapport des cotes est de 4,5 chez les hommes et 10,2 chez les femmes.",
+       "Chez les femmes, le rapport est plus haut, mais le risque absolu plus bas."
+      ]
+     },
+     "critique": {
+      "force": 4,
+      "texte": [
+       "La méta-analyse est récente et large.",
+       "Les études diffèrent beaucoup entre elles.",
+       "Les risques absolus viennent de registres hors de France."
+      ]
+     },
+     "sources": [
+      "whiting2022",
+      "whiting2021"
+     ]
+    },
+    {
+     "titre": "L’alcool et les drogues pèsent lourd",
+     "texte": [
+      "L’usage nocif de substances augmente nettement le risque.",
+      "C’est vrai avec ou sans trouble psychotique.",
+      "Une grande part du risque en excès passe par là."
+     ],
+     "schema": {
+      "type": "niveaux",
+      "titre": "Risque de violence comparé",
+      "items": [
+       {
+        "titre": "Sans trouble",
+        "texte": "Niveau de référence"
+       },
+       {
+        "titre": "Psychose sans substance",
+        "texte": "Risque plus élevé"
+       },
+       {
+        "titre": "Psychose avec substance",
+        "texte": "Risque bien plus élevé"
+       }
+      ]
+     },
+     "detail": {
+      "titre": "Des facteurs que les soins peuvent viser",
+      "texte": [
+       "Pour la psychose sans usage de substances, Fazel trouve un rapport des cotes de 2,1.",
+       "Avec usage de substances, il atteint 8,9.",
+       "L’usage sans psychose donne un niveau proche de ce dernier.",
+       "Une synthèse de 2025 porte sur la psychose. Les antécédents pénaux y sont le facteur le plus lié à la violence.",
+       "Le lien avec le cannabis demande encore des confirmations."
+      ]
+     },
+     "critique": {
+      "force": 4,
+      "texte": [
+       "Plusieurs méta-analyses vont dans le même sens.",
+       "Un lien observé ne prouve pas une cause.",
+       "Les diagnostics et les mesures varient entre études."
+      ]
+     },
+     "sources": [
+      "fazel2009",
+      "lagerberg2025"
+     ]
+    },
+    {
+     "titre": "Les personnes concernées subissent souvent des violences",
+     "texte": [
+      "Les troubles psychiques exposent davantage aux violences subies.",
+      "Ce risque touche de nombreux diagnostics.",
+      "Il mérite autant d’attention que le risque de violence."
+     ],
+     "schema": {
+      "type": "pour100",
+      "titre": "Violences subies avec une psychose",
+      "n": 20,
+      "legende": "En 3 ans au plus, 20 sur 100 subissent une violence",
+      "reste": "80 sans violence relevée"
+     },
+     "detail": {
+      "titre": "Des estimations différentes, un même sens",
+      "texte": [
+       "De Vries réunit 27 études sur des adultes avec un trouble psychotique.",
+       "La médiane des violences subies est de 20 personnes sur 100, sur 3 ans au plus.",
+       "Ces faits sont environ 4 à 6 fois plus fréquents qu’en population générale.",
+       "La HAS citait en 2011 un risque 7 à 17 fois plus élevé.",
+       "Au Danemark, le risque de crime violent subi augmente aussi après un diagnostic."
+      ]
+     },
+     "critique": {
+      "force": 4,
+      "texte": [
+       "Les trois sources vont dans le même sens.",
+       "Les chiffres changent selon la méthode et la durée observée.",
+       "Beaucoup de violences subies restent non déclarées."
+      ]
+     },
+     "sources": [
+      "devries2019",
+      "dean2018",
+      "has2011"
+     ]
+    },
+    {
+     "titre": "Les soins vont avec moins de violence",
+     "texte": [
+      "Les soins peuvent réduire le risque de violence.",
+      "L’interruption des soins demande de l’attention.",
+      "Ne modifiez jamais un traitement sans avis médical."
+     ],
+     "schema": {
+      "type": "tableau",
+      "titre": "Crimes violents pendant le traitement, Suède",
+      "entetes": [
+       "Traitement",
+       "Évolution observée"
+      ],
+      "lignes": [
+       [
+        "Antipsychotiques",
+        "Baisse proche de la moitié"
+       ],
+       [
+        "Stabilisateurs de l’humeur",
+        "Baisse dans le trouble bipolaire seulement"
+       ]
+      ]
+     },
+     "detail": {
+      "titre": "Chaque personne comparée à elle-même",
+      "texte": [
+       "Fazel a suivi 82 647 personnes traitées en Suède.",
+       "Les crimes violents baissent de 45 sur 100 pendant les antipsychotiques.",
+       "Ils baissent de 24 sur 100 pendant les stabilisateurs de l’humeur.",
+       "Ce chiffre réunit tous les diagnostics. La baisse se voit seulement dans le trouble bipolaire. Elle y est de 56 sur 100.",
+       "La HAS demande aussi d’éviter les ruptures de soins."
+      ]
+     },
+     "critique": {
+      "force": 3,
+      "texte": [
+       "L’étude n’a pas tiré les traitements au sort.",
+       "Comparer une personne à elle-même limite certains biais, pas tous.",
+       "Ces résultats ne pèsent pas les effets indésirables."
+      ]
+     },
+     "sources": [
+      "fazel2014",
+      "lagerberg2025",
+      "has2011"
+     ]
+    },
+    {
+     "titre": "Des récits de presse peuvent renforcer les préjugés",
+     "texte": [
+      "Une expérience a fait lire des articles sur une violence extrême.",
+      "L’auteur y avait un trouble psychique grave.",
+      "La lecture a renforcé les attitudes négatives.",
+      "La HAS demande aux médias d’éviter les étiquettes."
+     ],
+     "schema": {
+      "type": "etapes",
+      "titre": "Ce que l’expérience a observé",
+      "items": [
+       {
+        "titre": "Lecture",
+        "texte": "Un article sur une violence extrême"
+       },
+       {
+        "titre": "Jugement",
+        "texte": "Attitudes plus négatives"
+       },
+       {
+        "titre": "Demande",
+        "texte": "Plus de soutien à des restrictions sur les armes"
+       }
+      ]
+     },
+     "detail": {
+      "titre": "Une expérience avec tirage au sort",
+      "texte": [
+       "McGinty a réparti 1 797 adultes entre plusieurs lectures.",
+       "Le groupe témoin ne lisait aucun article.",
+       "Le soutien à des restrictions d’armes visant ces personnes a aussi augmenté."
+      ]
+     },
+     "critique": {
+      "force": 2,
+      "texte": [
+       "Il s’agit d’une seule expérience aux États-Unis.",
+       "Elle mesure des attitudes juste après la lecture.",
+       "La durée de l’effet n’est pas connue."
+      ]
+     },
+     "sources": [
+      "mcginty2013",
+      "has2011"
+     ]
+    },
+    {
+     "titre": "La loi distingue abolition et altération du discernement",
+     "texte": [
+      "Le discernement est la capacité de comprendre ses actes. La loi vise aussi le contrôle de ses actes.",
+      "S’il est aboli, la personne n’est pas responsable pénalement.",
+      "S’il est altéré, elle reste punissable.",
+      "Une consommation volontaire de substances peut changer ces règles."
+     ],
+     "schema": {
+      "type": "comparaison",
+      "titre": "Article 122-1 du code pénal",
+      "colonnes": [
+       {
+        "titre": "Abolition",
+        "items": [
+         "Pas de responsabilité pénale"
+        ]
+       },
+       {
+        "titre": "Altération",
+        "items": [
+         "La personne reste punissable",
+         "Prison réduite d’un tiers, sauf décision contraire",
+         "Soins adaptés si le trouble le justifie"
+        ]
+       }
+      ]
+     },
+     "detail": {
+      "titre": "Les précisions de la loi",
+      "texte": [
+       "La réduction est d’un tiers. La perpétuité est ramenée à 30 ans.",
+       "La justice peut écarter cette réduction. Pour un délit, elle doit le motiver spécialement.",
+       "Si le trouble le justifie, la peine doit permettre des soins. La justice prend d’abord un avis médical.",
+       "Article 122-1-1 : la personne reste responsable dans un cas précis. Elle a pris une substance juste avant, pour commettre ou faciliter l’infraction.",
+       "Article 122-1-2 : pas de réduction dans un autre cas. Des substances prises volontairement ont altéré le discernement. Leur usage était illicite ou manifestement excessif."
+      ]
+     },
+     "critique": {
+      "force": 4,
+      "texte": [
+       "C’est le droit français en vigueur.",
+       "L’évaluation repose sur des expertises, au cas par cas.",
+       "Ce résumé ne remplace pas un conseil juridique."
+      ]
+     },
+     "sources": [
+      "cp1221",
+      "cp12211",
+      "cp12212",
+      "circ2014",
+      "circ2022"
+     ]
+    }
+   ],
+   "messages": [
+    "La plupart des personnes avec un trouble psychique ne sont pas violentes.",
+    "Alcool et drogues augmentent nettement le risque.",
+    "Ces personnes sont aussi très exposées aux violences subies."
+   ],
+   "quiz": [
+    {
+     "question": "Quel facteur augmente nettement le risque dans une psychose ?",
+     "choix": [
+      "L’usage de substances",
+      "Le fait de parler seul",
+      "La vie en ville"
+     ],
+     "bonne": 0,
+     "explication": "Le risque est bien plus élevé avec cet usage.",
+     "sources": [
+      "fazel2009"
+     ]
+    },
+    {
+     "question": "Discernement aboli : que prévoit la loi ?",
+     "choix": [
+      "Une peine doublée",
+      "Une peine réduite d’un tiers",
+      "Aucune responsabilité pénale"
+     ],
+     "bonne": 2,
+     "explication": "La réduction d’un tiers concerne l’altération.",
+     "sources": [
+      "cp1221"
+     ]
+    },
+    {
+     "question": "Sur 35 ans, combien d’hommes avec schizophrénie commettent des violences ?",
+     "choix": [
+      "Presque tous",
+      "Moins d’un sur quatre",
+      "Trois sur quatre"
+     ],
+     "bonne": 1,
+     "explication": "La plupart n’en commettent pas.",
+     "sources": [
+      "whiting2022"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "prevenir",
+   "titre": "Évaluer le risque avec prudence et prévenir",
+   "piece": "calendrier",
+   "objectifs": [
+    "Comparer trois façons d’évaluer un risque.",
+    "Expliquer pourquoi un score ne prédit pas une personne.",
+    "Citer deux appuis pour sortir de la délinquance."
+   ],
+   "vrai_faux": [
+    {
+     "affirmation": "La plupart des personnes à faible risque restent sans violence.",
+     "reponse": true,
+     "explication": "La méta-analyse de 2012 trouve 91 sur 100.",
+     "sources": [
+      "fazel2012"
+     ]
+    },
+    {
+     "affirmation": "Un score de risque élevé annonce une récidive certaine.",
+     "reponse": false,
+     "explication": "Beaucoup de personnes classées à risque ne commettent pas de violence ensuite.",
+     "sources": [
+      "fazel2012"
+     ]
+    },
+    {
+     "affirmation": "La justice restaurative remplace le procès.",
+     "reponse": false,
+     "explication": "Elle reste distincte de la procédure pénale.",
+     "sources": [
+      "guide_jr"
+     ]
+    }
+   ],
+   "cas": {
+    "situation": [
+     "M. T. sort bientôt de prison.",
+     "Un outil le classe à risque élevé de violence."
+    ],
+    "question": "M. T. va-t-il recommencer ?",
+    "suite": [
+     "Un emploi l’attend.",
+     "Un proche peut l’héberger.",
+     "Il se montre très calme et poli pendant l’entretien."
+    ],
+    "issue": [
+     "Un groupe à risque élevé contient des personnes sans récidive.",
+     "Son calme en entretien ne prouve rien à lui seul.",
+     "L’emploi et le logement sont des appuis à soutenir."
+    ],
+    "incertain": [
+     "Aucun outil ne dit ce que fera M. T."
+    ]
+   },
+   "ecrans": [
+    {
+     "titre": "Il existe trois façons d’évaluer le risque",
+     "texte": [
+      "La récidive désigne ici une nouvelle infraction.",
+      "Le jugement clinique repose sur l’avis du professionnel.",
+      "L’outil actuariel calcule un score.",
+      "Le jugement structuré associe une grille et un avis."
+     ],
+     "schema": {
+      "type": "comparaison",
+      "titre": "Trois méthodes",
+      "colonnes": [
+       {
+        "titre": "Avis libre",
+        "items": [
+         "Expérience du professionnel",
+         "Sans grille commune"
+        ]
+       },
+       {
+        "titre": "Score actuariel",
+        "items": [
+         "Facteurs fixés d’avance",
+         "Calcul identique pour tous"
+        ]
+       },
+       {
+        "titre": "Jugement structuré",
+        "items": [
+         "Grille de facteurs",
+         "Conclusion du professionnel"
+        ]
+       }
+      ]
+     },
+     "detail": {
+      "titre": "Quelle méthode se trompe le moins",
+      "texte": [
+       "Hanson réunit 118 échantillons, soit 45 398 auteurs d’infractions sexuelles.",
+       "Les scores actuariels sont plus précis que l’avis libre.",
+       "Le jugement structuré se situe entre les deux."
+      ]
+     },
+     "critique": {
+      "force": 3,
+      "texte": [
+       "La méta-analyse ne porte que sur les infractions sexuelles. Pour la violence, Fazel ne voit pas cet écart.",
+       "La précision dépend de la question posée et du public évalué."
+      ]
+     },
+     "sources": [
+      "hanson2009",
+      "fazel2012"
+     ]
+    },
+    {
+     "titre": "Un classement à risque se trompe souvent",
+     "texte": [
+      "Les outils repèrent mieux les personnes à faible risque.",
+      "Parmi les personnes classées à risque, beaucoup ne recommencent pas.",
+      "Un score ne devrait pas décider seul d’un enfermement."
+     ],
+     "schema": {
+      "type": "pour100",
+      "titre": "Personnes classées à risque moyen ou élevé",
+      "n": 41,
+      "legende": "41 commettent ensuite une violence",
+      "reste": "59 n’en commettent pas"
+     },
+     "detail": {
+      "titre": "Deux méta-analyses à connaître",
+      "texte": [
+       "Fazel réunit 73 échantillons, suivis environ 50 mois en moyenne.",
+       "Pour la violence, la valeur médiane est de 41 sur 100 à risque moyen ou élevé.",
+       "Elle est de 91 sur 100 sans violence à faible risque.",
+       "Ogonah étudie la psychiatrie médico-légale : 49 études sur 50 ont un fort risque de biais.",
+       "Pour 4 outils, les scores de discrimination vont de 0,64 à 0,72. Un score de 0,5 vaut le hasard."
+      ]
+     },
+     "critique": {
+      "force": 4,
+      "texte": [
+       "Les résultats sont des médianes et varient beaucoup.",
+       "La précision change avec la fréquence de la récidive dans le groupe.",
+       "Un outil doit être vérifié sur le public français visé."
+      ]
+     },
+     "sources": [
+      "fazel2012",
+      "ogonah2023"
+     ]
+    },
+    {
+     "titre": "Les grands programmes ont des preuves fragiles",
+     "texte": [
+      "Le modèle risque, besoins, réceptivité guide beaucoup de programmes.",
+      "Une synthèse récente juge ses preuves de faible qualité.",
+      "En prison, les effets des programmes psychologiques restent incertains."
+     ],
+     "schema": {
+      "type": "etapes",
+      "titre": "Les trois principes",
+      "items": [
+       {
+        "titre": "Risque",
+        "texte": "Doser l’aide selon le risque"
+       },
+       {
+        "titre": "Besoins",
+        "texte": "Viser les facteurs liés aux délits"
+       },
+       {
+        "titre": "Réceptivité",
+        "texte": "Adapter la méthode à la personne"
+       }
+      ]
+     },
+     "detail": {
+      "titre": "Les critiques récentes",
+      "texte": [
+       "Andrews et Bonta ont développé ce modèle, noté RNR.",
+       "En 2024, Fazel réunit 26 méta-analyses : le soutien aux principes est inégal.",
+       "La revue relève un possible biais d’auteur et des études primaires faibles.",
+       "Beaudry réunit 29 essais en prison, avec 9 443 personnes.",
+       "Sans les petites études, la baisse de la récidive n’est plus significative.",
+       "Les communautés thérapeutiques paraissent utiles, sur 2 études seulement."
+      ]
+     },
+     "critique": {
+      "force": 3,
+      "texte": [
+       "Une preuve faible ne prouve pas que le modèle échoue.",
+       "Ces deux revues viennent en partie de la même équipe.",
+       "Peu de données concernent la France."
+      ]
+     },
+     "sources": [
+      "psc2007",
+      "fazel2024",
+      "beaudry2021"
+     ]
+    },
+    {
+     "titre": "Sortir de la délinquance prend du temps",
+     "texte": [
+      "La désistance est le processus qui mène à l’arrêt.",
+      "L’âge compte.",
+      "Un couple stable et un travail stable aussi.",
+      "Une nouvelle image de soi joue un rôle."
+     ],
+     "schema": {
+      "type": "reseau",
+      "titre": "Des appuis souvent observés",
+      "centre": "Arrêter",
+      "autour": [
+       "Avancer en âge",
+       "Couple stable",
+       "Travail stable",
+       "Nouvelle identité"
+      ]
+     },
+     "detail": {
+      "titre": "Arrêt et désistance",
+      "texte": [
+       "Laub et Sampson distinguent l’arrêt des délits et le processus qui le produit.",
+       "Ils jugent la perspective du parcours de vie la plus convaincante.",
+       "Elle regarde les institutions et les relations qui changent la vie."
+      ]
+     },
+     "critique": {
+      "force": 2,
+      "texte": [
+       "C’est une revue narrative, pas une méta-analyse.",
+       "Ces facteurs accompagnent l’arrêt sans le garantir.",
+       "Un emploi ou un couple ne se prescrivent pas."
+      ]
+     },
+     "sources": [
+      "laub2001"
+     ]
+    },
+    {
+     "titre": "La justice restaurative complète la procédure pénale",
+     "texte": [
+      "Victime et auteur y participent volontairement.",
+      "Un tiers indépendant et formé les accompagne.",
+      "Depuis juillet 2026, chacun doit être informé de cette possibilité.",
+      "L’auteur doit avoir reconnu les faits."
+     ],
+     "schema": {
+      "type": "etapes",
+      "titre": "Le cadre en France",
+      "items": [
+       {
+        "titre": "Information",
+        "texte": "Complète, pour chacun"
+       },
+       {
+        "titre": "Accord",
+        "texte": "Participation volontaire"
+       },
+       {
+        "titre": "Rencontre",
+        "texte": "Avec un tiers formé"
+       }
+      ]
+     },
+     "detail": {
+      "titre": "Formes possibles et effets mesurés",
+      "texte": [
+       "Le code de procédure pénale la prévoit à l’article 10-1 depuis 2014.",
+       "Elle peut prendre la forme d’une médiation ou de rencontres en groupe.",
+       "Strang trouve une baisse modeste des nouvelles condamnations, et des victimes plus satisfaites.",
+       "En 2025, Fulham trouve une petite baisse générale, mais pas de baisse nette pour la violence.",
+       "Fulham confirme une plus grande satisfaction des victimes."
+      ]
+     },
+     "critique": {
+      "force": 3,
+      "texte": [
+       "Les essais portent sur des volontaires, hors de France pour l’essentiel.",
+       "L’effet sur la récidive est discuté.",
+       "La mesure ne change pas à elle seule la peine."
+      ]
+     },
+     "sources": [
+      "circ2014",
+      "circ2026",
+      "cpp1011",
+      "guide_jr",
+      "strang2013",
+      "fulham2025"
+     ]
+    },
+    {
+     "titre": "La prévention peut commencer très tôt",
+     "texte": [
+      "Des programmes aident les parents de jeunes enfants.",
+      "Ils réduisent les problèmes de comportement.",
+      "Des personnes attirées sexuellement par des enfants peuvent être aidées.",
+      "La ligne STOP les écoute au 0 806 23 10 63."
+     ],
+     "schema": {
+      "type": "comparaison",
+      "titre": "Deux préventions différentes",
+      "colonnes": [
+       {
+        "titre": "Familles",
+        "items": [
+         "Soutien aux parents",
+         "Avant les 5 ans"
+        ]
+       },
+       {
+        "titre": "Ligne STOP",
+        "items": [
+         "Écoute et orientation",
+         "Prévenir le passage à l’acte"
+        ]
+       }
+      ]
+     },
+     "detail": {
+      "titre": "Les preuves et la ligne STOP",
+      "texte": [
+       "En 2016, Piquero met à jour sa synthèse. Elle réunit 78 études sur les jeunes enfants.",
+       "Les programmes réduisent les problèmes de conduite. Les études positives sont peut-être plus souvent publiées.",
+       "La ligne STOP évalue la demande et oriente vers des soins adaptés.",
+       "La personne qui appelle peut rester anonyme."
+      ]
+     },
+     "critique": {
+      "force": 3,
+      "texte": [
+       "Les essais sur les parents sont nombreux et concordants.",
+       "Les effets sur la délinquance adulte sont moins documentés.",
+       "La présentation de la ligne STOP ne mesure pas son efficacité."
+      ]
+     },
+     "sources": [
+      "piquero2016",
+      "piquero2008",
+      "stop2021",
+      "an2023"
+     ]
+    },
+    {
+     "titre": "Les victimes ont besoin d’appui",
+     "texte": [
+      "Une agression peut atteindre la santé psychique.",
+      "Le 116 006 écoute et oriente les victimes.",
+      "Il est gratuit, tous les jours, de 9 h à 20 h.",
+      "En urgence, appelez le 17 ou le 112."
+     ],
+     "schema": {
+      "type": "tableau",
+      "titre": "Qui appeler",
+      "entetes": [
+       "Numéro",
+       "Pour quoi"
+      ],
+      "lignes": [
+       [
+        "17",
+        "Police en urgence"
+       ],
+       [
+        "112",
+        "Urgence partout en Europe"
+       ],
+       [
+        "114",
+        "Par SMS, si parler impossible"
+       ],
+       [
+        "3919",
+        "Violences faites aux femmes"
+       ],
+       [
+        "116 006",
+        "Aide à toutes les victimes"
+       ],
+       [
+        "3114",
+        "Idées de suicide"
+       ]
+      ]
+     },
+     "detail": {
+      "titre": "Précisions utiles",
+      "texte": [
+       "Le 3919 est anonyme et ouvert jour et nuit. Il ne traite pas les urgences.",
+       "Le 114 sert aussi aux personnes sourdes ou malentendantes.",
+       "Hors métropole, l’aide aux victimes répond au +33 1 80 52 33 76.",
+       "Après une agression sexuelle, les troubles les plus liés sont le stress post-traumatique et le risque suicidaire. En cas d’idées de suicide, appelez le 3114."
+      ]
+     },
+     "critique": {
+      "force": 3,
+      "texte": [
+       "Les numéros viennent de pages officielles.",
+       "Le lien avec la santé psychique repose sur une méta-analyse.",
+       "Chaque victime réagit à sa façon."
+      ]
+     },
+     "sources": [
+      "sp_victimes",
+      "annuaire116",
+      "dworkin2017",
+      "info3114"
+     ]
+    }
+   ],
+   "messages": [
+    "Un score aide à réfléchir, il ne prédit pas une personne.",
+    "Les preuves des programmes sont inégales.",
+    "Prévenir tôt et soutenir les victimes font partie du travail."
+   ],
+   "quiz": [
+    {
+     "question": "Que combine le jugement professionnel structuré ?",
+     "choix": [
+      "Deux avis libres",
+      "Une grille et un avis",
+      "Un vote du public"
+     ],
+     "bonne": 1,
+     "explication": "La grille guide, le professionnel conclut.",
+     "sources": [
+      "hanson2009"
+     ]
+    },
+    {
+     "question": "Que montre Beaudry sur les programmes en prison ?",
+     "choix": [
+      "L’effet s’efface sans les petites études",
+      "Ils réussissent tous",
+      "Aucun n’a été étudié"
+     ],
+     "bonne": 0,
+     "explication": "Les petites études gonflaient l’effet moyen.",
+     "sources": [
+      "beaudry2021"
+     ]
+    },
+    {
+     "question": "Quel numéro aide les victimes d’infractions ?",
+     "choix": [
+      "Le 112 seulement",
+      "Aucun numéro",
+      "Le 116 006"
+     ],
+     "bonne": 2,
+     "explication": "Le 116 006 est gratuit et ouvert tous les jours.",
+     "sources": [
+      "annuaire116"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "idees-recues",
+   "titre": "Les idées reçues résistent mal aux études",
+   "piece": "entretien",
+   "objectifs": [
+    "Expliquer les limites du profilage.",
+    "Situer la rareté des meurtres en série.",
+    "Écarter le regard fuyant comme preuve de mensonge."
+   ],
+   "vrai_faux": [
+    {
+     "affirmation": "Un regard fuyant prouve qu’une personne ment.",
+     "reponse": false,
+     "explication": "Les indices du comportement sont faibles et peu fiables.",
+     "sources": [
+      "vrij2019"
+     ]
+    },
+    {
+     "affirmation": "Relier des faits à un même auteur donne des résultats encourageants.",
+     "reponse": true,
+     "explication": "Une revue trouve une précision moyenne à forte.",
+     "sources": [
+      "fox2018"
+     ]
+    },
+    {
+     "affirmation": "La plupart des meurtres sont commis en série.",
+     "reponse": false,
+     "explication": "Le FBI estime cette part à moins d’un sur 100.",
+     "sources": [
+      "fbi2008"
+     ]
+    }
+   ],
+   "cas": {
+    "situation": [
+     "Mme S., bénévole, écoute un jeune homme.",
+     "Il raconte une agression subie.",
+     "Il détourne les yeux et hésite."
+    ],
+    "question": "Ment-il ?",
+    "suite": [
+     "Une collègue dit : « Regardez ses yeux, il invente. »",
+     "Il demande si quelqu’un va le croire."
+    ],
+    "issue": [
+     "Le regard et l’hésitation ne permettent pas de trancher.",
+     "Le rôle de Mme S. est d’écouter et d’orienter.",
+     "Elle peut lui donner le numéro 116 006."
+    ],
+    "incertain": [
+     "Cet échange ne permet pas d’établir les faits."
+    ]
+   },
+   "ecrans": [
+    {
+     "titre": "La précision du profilage reste peu démontrée",
+     "texte": [
+      "Le profilage décrit un auteur inconnu à partir des faits.",
+      "Une méta-analyse de 2007 compare des profileurs à d’autres personnes.",
+      "Ses résultats sont mitigés."
+     ],
+     "schema": {
+      "type": "comparaison",
+      "titre": "Profileurs face à d’autres personnes",
+      "colonnes": [
+       {
+        "titre": "Première analyse",
+        "items": [
+         "Détails : pas mieux",
+         "Portrait global : un peu mieux"
+        ]
+       },
+       {
+        "titre": "Seconde analyse",
+        "items": [
+         "Actes commis : pas mieux",
+         "Autres points : mieux"
+        ]
+       }
+      ]
+     },
+     "detail": {
+      "titre": "Deux analyses aux résultats différents",
+      "texte": [
+       "Dans la première, profileurs et enquêteurs expérimentés ne dépassent pas les autres sur les détails.",
+       "Ils font un peu mieux sur le portrait d’ensemble.",
+       "Dans la seconde, les profileurs déclarés font mieux sur plusieurs points, pas sur les actes.",
+       "Les auteurs soulignent les faiblesses des études."
+      ]
+     },
+     "critique": {
+      "force": 3,
+      "texte": [
+       "La méta-analyse date de 2007 et repose sur des données fragiles.",
+       "Un chercheur favorable au profilage, Kocsis, conteste ses conclusions.",
+       "Elle n’a pas évalué la pratique en France."
+      ]
+     },
+     "sources": [
+      "snook2007",
+      "kocsis2010"
+     ]
+    },
+    {
+     "titre": "Relier des faits est mieux évalué qu’un portrait",
+     "texte": [
+      "Une revue de 2018 examine 426 publications.",
+      "Peu d’entre elles évaluent sérieusement les portraits.",
+      "Relier des faits à un même auteur est mieux évalué."
+     ],
+     "schema": {
+      "type": "comparaison",
+      "titre": "Deux tâches différentes",
+      "colonnes": [
+       {
+        "titre": "Relier des faits",
+        "items": [
+         "Même auteur ou non",
+         "Précision moyenne à forte"
+        ]
+       },
+       {
+        "titre": "Dresser un portrait",
+        "items": [
+         "Qui est l’auteur",
+         "Peu évalué"
+        ]
+       }
+      ]
+     },
+     "detail": {
+      "titre": "Des progrès, pas encore des preuves",
+      "texte": [
+       "Fox et Farrington couvrent les publications de 1976 à 2016.",
+       "La rigueur des travaux a nettement progressé.",
+       "Les portraits proposés diffèrent beaucoup en nombre, en nom et en contenu."
+      ]
+     },
+     "critique": {
+      "force": 3,
+      "texte": [
+       "La revue est large.",
+       "Le résultat chiffré concerne le rapprochement d’affaires, pas le portrait.",
+       "Une bonne statistique ne suffit pas à désigner une personne."
+      ]
+     },
+     "sources": [
+      "fox2018"
+     ]
+    },
+    {
+     "titre": "Des actes semblables ne désignent pas des auteurs semblables",
+     "texte": [
+      "Le profilage suppose un lien entre les actes et la personne.",
+      "Une étude a testé ce lien sur 100 dossiers.",
+      "Elle ne l’a pas retrouvé."
+     ],
+     "schema": {
+      "type": "comparaison",
+      "titre": "Une hypothèse mise à l’épreuve",
+      "colonnes": [
+       {
+        "titre": "L’hypothèse",
+        "items": [
+         "Mêmes actes, mêmes profils"
+        ]
+       },
+       {
+        "titre": "Le résultat",
+        "items": [
+         "Âge non lié",
+         "Situation sociale non liée",
+         "Casier non lié"
+        ]
+       }
+      ]
+     },
+     "detail": {
+      "titre": "L’étude de Mokros et Alison",
+      "texte": [
+       "Elle porte sur 100 hommes auteurs de viols par un inconnu, au Royaume-Uni.",
+       "Les auteurs aux actes proches ne se ressemblaient pas davantage.",
+       "Les chercheurs jugent cette hypothèse trop simple pour fonder un profilage."
+      ]
+     },
+     "critique": {
+      "force": 2,
+      "texte": [
+       "C’est une seule étude, sur un seul type de fait.",
+       "Ses données datent d’avant 2002.",
+       "D’autres méthodes pourraient trouver des liens plus fins."
+      ]
+     },
+     "sources": [
+      "mokros2002"
+     ]
+    },
+    {
+     "titre": "Des récits frappants entretiennent la croyance",
+     "texte": [
+      "Les réussites racontées circulent beaucoup.",
+      "Les prédictions justes marquent plus que les erreurs.",
+      "Le titre d’expert inspire confiance.",
+      "La fiction se mêle aux faits."
+     ],
+     "schema": {
+      "type": "reseau",
+      "titre": "Ce qui nourrit la croyance",
+      "centre": "Le profilage marche",
+      "autour": [
+       "Anecdotes",
+       "Répétition",
+       "Titre d’expert",
+       "Réussites mises en avant",
+       "Fiction"
+      ]
+     },
+     "detail": {
+      "titre": "Les erreurs de raisonnement",
+      "texte": [
+       "Snook et ses collègues parlent d’une illusion possible.",
+       "Des informations floues peuvent recevoir un sens après coup.",
+       "Ils concluent que le profilage ne devrait pas guider une enquête."
+      ]
+     },
+     "critique": {
+      "force": 1,
+      "texte": [
+       "C’est une analyse argumentée, pas une expérience.",
+       "Elle reflète la position critique de ses auteurs."
+      ]
+     },
+     "sources": [
+      "snook2008"
+     ]
+    },
+    {
+     "titre": "Les meurtres en série sont très rares",
+     "texte": [
+      "Le FBI est la police fédérale des États-Unis.",
+      "Il juge les meurtres en série très rares.",
+      "Il rejette aussi plusieurs clichés sur leurs auteurs."
+     ],
+     "schema": {
+      "type": "pour100",
+      "titre": "Meurtres aux États-Unis, selon le FBI",
+      "n": 1,
+      "legende": "moins de 1 meurtre sur 100 en série",
+      "reste": "plus de 99 hors série"
+     },
+     "detail": {
+      "titre": "Définition et clichés écartés",
+      "texte": [
+       "Le FBI parle d’au moins deux victimes, tuées par le même auteur, lors de faits séparés.",
+       "Ces auteurs ne sont pas tous isolés.",
+       "Leurs motifs ne sont pas toujours sexuels.",
+       "Ils n’ont pas tous un trouble mental grave, ni une intelligence hors norme."
+      ]
+     },
+     "critique": {
+      "force": 1,
+      "texte": [
+       "Ce rapport réunit des avis d’experts, pas une étude chiffrée.",
+       "Il concerne les États-Unis et date de la fin des années 2000.",
+       "Les définitions des meurtres en série varient."
+      ]
+     },
+     "sources": [
+      "fbi2008"
+     ]
+    },
+    {
+     "titre": "Certaines images du crime accompagnent la peur",
+     "texte": [
+      "Les journaux télévisés locaux vont avec plus de peur du crime.",
+      "Une étude le constate, quel que soit le niveau local du crime.",
+      "Une autre étude ne retrouve pas ce lien.",
+      "Le type de programme semble compter."
+     ],
+     "schema": {
+      "type": "tableau",
+      "titre": "Deux études américaines",
+      "entetes": [
+       "Étude",
+       "Lié à la peur"
+      ],
+      "lignes": [
+       [
+        "2003",
+        "Journaux télévisés locaux"
+       ],
+       [
+        "2011",
+        "Émissions sur des faits réels"
+       ]
+      ]
+     },
+     "detail": {
+      "titre": "Ce que chaque étude a mesuré",
+      "texte": [
+       "Romer utilise des enquêtes nationales et plus de 2 300 habitants de Philadelphie.",
+       "Kort-Butler ne trouve pas de lien entre les informations et la peur.",
+       "Les fictions policières sont liées à un soutien à la peine de mort."
+      ]
+     },
+     "critique": {
+      "force": 2,
+      "texte": [
+       "Ces études observent des liens, sans prouver une cause.",
+       "Elles datent de la télévision, avant les réseaux sociaux actuels.",
+       "Elles viennent des États-Unis."
+      ]
+     },
+     "sources": [
+      "romer2003",
+      "kortbutler2011"
+     ]
+    },
+    {
+     "titre": "Le corps ne permet pas de lire un mensonge",
+     "texte": [
+      "Les gens repèrent mal le mensonge.",
+      "Leurs réponses sont à peine meilleures que le hasard.",
+      "Les gestes et le regard sont des indices peu fiables."
+     ],
+     "schema": {
+      "type": "pour100",
+      "titre": "Jugements sur le vrai et le faux",
+      "n": 54,
+      "legende": "54 jugements justes sur 100",
+      "reste": "46 erreurs, contre 50 au hasard"
+     },
+     "detail": {
+      "titre": "Des résultats sur de très nombreux juges",
+      "texte": [
+       "Bond et DePaulo réunissent 206 documents et 24 483 juges.",
+       "Les juges repèrent 47 mensonges sur 100 et 61 vérités sur 100.",
+       "La voix aide un peu plus que l’image.",
+       "Vrij montre que les idées fausses sur le mensonge sont tenaces."
+      ]
+     },
+     "critique": {
+      "force": 4,
+      "texte": [
+       "La méta-analyse est très large et les résultats sont stables.",
+       "Il s’agit surtout de situations d’étude, sans aide ni formation.",
+       "Ces résultats ne disent rien sur un récit en particulier."
+      ]
+     },
+     "sources": [
+      "bond2006",
+      "vrij2019"
+     ]
+    }
+   ],
+   "messages": [
+    "Le portrait d’un auteur inconnu reste peu fiable.",
+    "Les meurtres en série sont rares, même s’ils marquent.",
+    "Aucun geste ne prouve un mensonge."
+   ],
+   "quiz": [
+    {
+     "question": "En moyenne, combien de jugements sur le mensonge sont justes ?",
+     "choix": [
+      "Environ 90 sur 100",
+      "Presque tous",
+      "Environ 54 sur 100"
+     ],
+     "bonne": 2,
+     "explication": "Le hasard en donnerait 50.",
+     "sources": [
+      "bond2006"
+     ]
+    },
+    {
+     "question": "Selon le FBI, quelle part des meurtres est en série ?",
+     "choix": [
+      "Environ la moitié",
+      "Moins d’un sur 100",
+      "Environ un sur dix"
+     ],
+     "bonne": 1,
+     "explication": "Ces affaires sont rares mais très médiatisées.",
+     "sources": [
+      "fbi2008"
+     ]
+    },
+    {
+     "question": "Qu’a observé l’étude de Mokros et Alison ?",
+     "choix": [
+      "Pas de lien attendu entre actes et profils",
+      "Des actes proches, des auteurs proches",
+      "Un profil unique pour tous"
+     ],
+     "bonne": 0,
+     "explication": "L’âge, la situation sociale et le casier ne suivaient pas les actes.",
+     "sources": [
+      "mokros2002"
+     ]
+    }
+   ]
+  }
+ ],
+ "glossaire": {
+  "passage à l’acte": "Moment où une personne commet un acte, ici une infraction.",
+  "déviance": "Écart à une règle d’un groupe. Elle n’est pas toujours punie par la loi.",
+  "infraction": "Acte interdit par la loi, avec une peine prévue.",
+  "contravention": "Infraction la moins grave, punie d’une amende.",
+  "délit": "Infraction de gravité moyenne, qui peut mener en prison.",
+  "crime": "Infraction la plus grave.",
+  "chiffre noir": "Ensemble des faits que les services ne connaissent pas.",
+  "enquête de victimation": "Enquête qui demande aux personnes les faits qu’elles ont subis.",
+  "SSMSI": "Service statistique ministériel de la sécurité intérieure.",
+  "VRS": "Enquête Vécu et ressenti en matière de sécurité.",
+  "HAS": "Haute Autorité de santé, qui publie des recommandations en France.",
+  "méta-analyse": "Calcul qui combine les résultats de plusieurs études.",
+  "rapport des cotes": "Mesure qui compare deux groupes. 1 signifie aucune différence. Ce n’est pas un nombre de personnes.",
+  "risque absolu": "Part des personnes concernées par un fait sur une durée.",
+  "psychose": "Perte de contact avec la réalité, avec idées délirantes ou hallucinations.",
+  "discernement": "Capacité de comprendre ce que l’acte signifie.",
+  "récidive": "En recherche, nouvelle infraction après une première. En droit, le mot a un sens plus étroit.",
+  "désistance": "Processus qui conduit une personne à arrêter de commettre des infractions.",
+  "justice restaurative": "Mesure volontaire entre victimes et auteurs, avec un tiers formé.",
+  "profilage": "Description d’un auteur inconnu à partir des faits.",
+  "FBI": "Police fédérale des États-Unis."
+ },
+ "sources": {
+  "sp_infractions": {
+   "apa": "Service-Public. (2026). Quelles sont les différences entre une contravention, un délit et un crime ? Direction de l’information légale et administrative.",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1157",
+   "doi": null,
+   "nature": "page officielle",
+   "court": "Service-Public, 2026",
+   "droit": true
+  },
+  "blatier2025": {
+   "apa": "Blatier, C. (2025). Introduction à la psychocriminologie (3e éd.). Dunod. Pour aller plus loin.",
+   "url": "https://www.dunod.com/sciences-humaines-et-sociales/introduction-psychocriminologie-1",
+   "doi": null,
+   "nature": "livre"
+  },
+  "becker_ou": {
+   "apa": "The Open University. (s. d.). Discovering disorder: Young people and delinquency, section 3.1. OpenLearn. Présente Becker, H. S. (1963), Outsiders: Studies in the sociology of deviance.",
+   "url": "https://www.open.edu/openlearn/society-politics-law/discovering-disorder-young-people-and-delinquency/content-section-3.1",
+   "doi": null,
+   "nature": "page officielle",
+   "court": "Open University, d’après Becker"
+  },
+  "bilan2025": {
+   "apa": "Service statistique ministériel de la sécurité intérieure. (2026). Insécurité et délinquance en 2025 : bilan statistique. Ministère de l’Intérieur.",
+   "url": "https://statistiques.interieur.gouv.fr/ssmsi/files/ssmsi/2026-07/Ins%C3%A9curit%C3%A9%20et%20d%C3%A9linquance%20en%202025%20-%20Bilan%20statistique%20-%20%C3%A9dition%202026%20-%20SSMSI.pdf",
+   "doi": null,
+   "nature": "statistique",
+   "court": "SSMSI, bilan 2025"
+  },
+  "interieur2026": {
+   "apa": "Ministère de l’Intérieur. (2026, 9 juillet). Insécurité et délinquance en 2025 : bilan statistique et atlas départemental.",
+   "url": "https://www.interieur.gouv.fr/actualites/communiques-de-presse/insecurite-et-delinquance-en-2025-bilan-statistique-et-atlas-departemental",
+   "doi": null,
+   "nature": "page officielle",
+   "court": "Ministère de l’Intérieur, 2026"
+  },
+  "vrs2025": {
+   "apa": "Service statistique ministériel de la sécurité intérieure. (2026). Vécu et ressenti en matière de sécurité : victimation, délinquance et sentiment d’insécurité. Rapport d’enquête, édition 2025. Ministère de l’Intérieur.",
+   "url": "https://statistiques.interieur.gouv.fr/ssmsi/files/ssmsi/2026-10/SSMSI_VRS_2026.pdf",
+   "doi": null,
+   "nature": "statistique",
+   "court": "SSMSI, rapport VRS, édition 2025"
+  },
+  "circ2026": {
+   "apa": "Direction des affaires criminelles et des grâces. (2026, 24 juillet). Circulaire JUSD2620654C de présentation de la loi n° 2026-651 du 23 juillet 2026 sur la justice criminelle et le respect des victimes. Ministère de la Justice.",
+   "url": "https://www.justice.gouv.fr/sites/default/files/2026-07/JUSD2620654C.pdf",
+   "doi": null,
+   "nature": "page officielle",
+   "court": "Circulaire du 24 juillet 2026",
+   "droit": true
+  },
+  "dodge2003": {
+   "apa": "Dodge, K. A., & Pettit, G. S. (2003). A biopsychosocial model of the development of chronic conduct problems in adolescence. Developmental Psychology, 39(2), 349-371. https://doi.org/10.1037/0012-1649.39.2.349",
+   "url": "https://doi.org/10.1037/0012-1649.39.2.349",
+   "doi": "10.1037/0012-1649.39.2.349",
+   "nature": "revue"
+  },
+  "akers2009": {
+   "apa": "Akers, R. L. (2009). Social learning and social structure: A general theory of crime and deviance. Routledge. https://doi.org/10.4324/9781315129587",
+   "url": "https://doi.org/10.4324/9781315129587",
+   "doi": "10.4324/9781315129587",
+   "nature": "livre"
+  },
+  "pratt2010": {
+   "apa": "Pratt, T. C., Cullen, F. T., Sellers, C. S., Winfree, L. T., Madensen, T. D., Daigle, L. E., Fearn, N. E., & Gau, J. M. (2010). The empirical status of social learning theory: A meta-analysis. Justice Quarterly, 27(6), 765-802. https://doi.org/10.1080/07418820903379610",
+   "url": "https://doi.org/10.1080/07418820903379610",
+   "doi": "10.1080/07418820903379610",
+   "nature": "meta-analyse"
+  },
+  "agnew1992": {
+   "apa": "Agnew, R. (1992). Foundation for a general strain theory of crime and delinquency. Criminology, 30(1), 47-88. https://doi.org/10.1111/j.1745-9125.1992.tb01093.x",
+   "url": "https://doi.org/10.1111/j.1745-9125.1992.tb01093.x",
+   "doi": "10.1111/j.1745-9125.1992.tb01093.x",
+   "nature": "revue"
+  },
+  "costello2020": {
+   "apa": "Costello, B. J., & Laub, J. H. (2020). Social control theory: The legacy of Travis Hirschi’s Causes of Delinquency. Annual Review of Criminology, 3, 21-41. https://doi.org/10.1146/annurev-criminol-011419-041527",
+   "url": "https://doi.org/10.1146/annurev-criminol-011419-041527",
+   "doi": "10.1146/annurev-criminol-011419-041527",
+   "nature": "revue"
+  },
+  "cohen1979": {
+   "apa": "Cohen, L. E., & Felson, M. (1979). Social change and crime rate trends: A routine activity approach. American Sociological Review, 44(4), 588-608. https://doi.org/10.2307/2094589",
+   "url": "https://doi.org/10.2307/2094589",
+   "doi": "10.2307/2094589",
+   "nature": "etude"
+  },
+  "braga2019": {
+   "apa": "Braga, A. A., Turchan, B. S., Papachristos, A. V., & Hureau, D. M. (2019). Hot spots policing of small geographic areas effects on crime. Campbell Systematic Reviews, 15(3), e1046. https://doi.org/10.1002/cl2.1046",
+   "url": "https://doi.org/10.1002/cl2.1046",
+   "doi": "10.1002/cl2.1046",
+   "nature": "meta-analyse"
+  },
+  "petrosino2010": {
+   "apa": "Petrosino, A., Turpin-Petrosino, C., & Guckenburg, S. (2010). Formal system processing of juveniles: Effects on delinquency. Campbell Systematic Reviews, 6(1). https://doi.org/10.4073/csr.2010.1",
+   "url": "https://doi.org/10.4073/csr.2010.1",
+   "doi": "10.4073/csr.2010.1",
+   "nature": "meta-analyse"
+  },
+  "chiricos2007": {
+   "apa": "Chiricos, T., Barrick, K., Bales, W., & Bontrager, S. (2007). The labeling of convicted felons and its consequences for recidivism. Criminology, 45(3), 547-581. https://doi.org/10.1111/j.1745-9125.2007.00089.x",
+   "url": "https://doi.org/10.1111/j.1745-9125.2007.00089.x",
+   "doi": "10.1111/j.1745-9125.2007.00089.x",
+   "nature": "etude"
+  },
+  "bernburg2006": {
+   "apa": "Bernburg, J. G., Krohn, M. D., & Rivera, C. J. (2006). Official labeling, criminal embeddedness, and subsequent delinquency. Journal of Research in Crime and Delinquency, 43(1), 67-88. https://doi.org/10.1177/0022427805280068",
+   "url": "https://doi.org/10.1177/0022427805280068",
+   "doi": "10.1177/0022427805280068",
+   "nature": "etude"
+  },
+  "moffitt1993": {
+   "apa": "Moffitt, T. E. (1993). Adolescence-limited and life-course-persistent antisocial behavior: A developmental taxonomy. Psychological Review, 100(4), 674-701. https://doi.org/10.1037/0033-295x.100.4.674",
+   "url": "https://doi.org/10.1037/0033-295x.100.4.674",
+   "doi": "10.1037/0033-295x.100.4.674",
+   "nature": "revue"
+  },
+  "moffitt2018": {
+   "apa": "Moffitt, T. E. (2018). Male antisocial behaviour in adolescence and beyond. Nature Human Behaviour, 2, 177-186. https://doi.org/10.1038/s41562-018-0309-4",
+   "url": "https://doi.org/10.1038/s41562-018-0309-4",
+   "doi": "10.1038/s41562-018-0309-4",
+   "nature": "revue"
+  },
+  "fitton2020": {
+   "apa": "Fitton, L., Yu, R., & Fazel, S. (2020). Childhood maltreatment and violent outcomes: A systematic review and meta-analysis of prospective studies. Trauma, Violence, & Abuse, 21(4), 754-768. https://doi.org/10.1177/1524838018795269",
+   "url": "https://doi.org/10.1177/1524838018795269",
+   "doi": "10.1177/1524838018795269",
+   "nature": "meta-analyse"
+  },
+  "hughes2017": {
+   "apa": "Hughes, K., Bellis, M. A., Hardcastle, K. A., Sethi, D., Butchart, A., Mikton, C., Jones, L., & Dunne, M. P. (2017). The effect of multiple adverse childhood experiences on health: A systematic review and meta-analysis. The Lancet Public Health, 2(8), e356-e366. https://doi.org/10.1016/S2468-2667(17)30118-4",
+   "url": "https://doi.org/10.1016/S2468-2667(17)30118-4",
+   "doi": "10.1016/S2468-2667(17)30118-4",
+   "nature": "meta-analyse"
+  },
+  "has2011": {
+   "apa": "Haute Autorité de Santé. (2011). Dangerosité psychiatrique : étude et évaluation des facteurs de risque de violence hétéro-agressive chez les personnes ayant des troubles schizophréniques ou des troubles de l’humeur. Recommandations de la commission d’audition.",
+   "url": "https://www.has-sante.fr/upload/docs/application/pdf/2011-07/evaluation_de_la_dangerosite_psychiatrique_-_recommandations_2011-07-06_15-48-9_213.pdf",
+   "doi": null,
+   "nature": "recommandation",
+   "court": "HAS, 2011"
+  },
+  "grann2006": {
+   "apa": "Fazel, S., & Grann, M. (2006). The population impact of severe mental illness on violent crime. American Journal of Psychiatry, 163(8), 1397-1403. https://doi.org/10.1176/ajp.2006.163.8.1397",
+   "url": "https://doi.org/10.1176/ajp.2006.163.8.1397",
+   "doi": "10.1176/ajp.2006.163.8.1397",
+   "nature": "etude"
+  },
+  "whiting2022": {
+   "apa": "Whiting, D., Gulati, G., Geddes, J. R., & Fazel, S. (2022). Association of schizophrenia spectrum disorders and violence perpetration in adults and adolescents from 15 countries: A systematic review and meta-analysis. JAMA Psychiatry, 79(2), 120-132. https://doi.org/10.1001/jamapsychiatry.2021.3721",
+   "url": "https://doi.org/10.1001/jamapsychiatry.2021.3721",
+   "doi": "10.1001/jamapsychiatry.2021.3721",
+   "nature": "meta-analyse"
+  },
+  "whiting2021": {
+   "apa": "Whiting, D., Lichtenstein, P., & Fazel, S. (2021). Violence and mental disorders: A structured review of associations by individual diagnoses, risk factors, and risk assessment. The Lancet Psychiatry, 8(2), 150-161. https://doi.org/10.1016/S2215-0366(20)30262-5",
+   "url": "https://doi.org/10.1016/S2215-0366(20)30262-5",
+   "doi": "10.1016/S2215-0366(20)30262-5",
+   "nature": "revue"
+  },
+  "fazel2009": {
+   "apa": "Fazel, S., Gulati, G., Linsell, L., Geddes, J. R., & Grann, M. (2009). Schizophrenia and violence: Systematic review and meta-analysis. PLoS Medicine, 6(8), e1000120. https://doi.org/10.1371/journal.pmed.1000120",
+   "url": "https://doi.org/10.1371/journal.pmed.1000120",
+   "doi": "10.1371/journal.pmed.1000120",
+   "nature": "meta-analyse"
+  },
+  "lagerberg2025": {
+   "apa": "Lagerberg, T., Lambe, S., Paulino, A., Yu, R., & Fazel, S. (2025). Systematic review of risk factors for violence in psychosis: 10-year update. The British Journal of Psychiatry, 226(2), 100-107. https://doi.org/10.1192/bjp.2024.120",
+   "url": "https://doi.org/10.1192/bjp.2024.120",
+   "doi": "10.1192/bjp.2024.120",
+   "nature": "meta-analyse"
+  },
+  "devries2019": {
+   "apa": "de Vries, B., van Busschbach, J. T., van der Stouwe, E. C. D., Aleman, A., van Dijk, J. J. M., Lysaker, P. H., Arends, J., Nijman, S. A., & Pijnenborg, G. H. M. (2019). Prevalence rate and risk factors of victimization in adult patients with a psychotic disorder: A systematic review and meta-analysis. Schizophrenia Bulletin, 45(1), 114-126. https://doi.org/10.1093/schbul/sby020",
+   "url": "https://doi.org/10.1093/schbul/sby020",
+   "doi": "10.1093/schbul/sby020",
+   "nature": "meta-analyse"
+  },
+  "dean2018": {
+   "apa": "Dean, K., Laursen, T. M., Pedersen, C. B., Webb, R. T., Mortensen, P. B., & Agerbo, E. (2018). Risk of being subjected to crime, including violent crime, after onset of mental illness: A Danish national registry study using police data. JAMA Psychiatry, 75(7), 689-696. https://doi.org/10.1001/jamapsychiatry.2018.0534",
+   "url": "https://doi.org/10.1001/jamapsychiatry.2018.0534",
+   "doi": "10.1001/jamapsychiatry.2018.0534",
+   "nature": "etude"
+  },
+  "fazel2014": {
+   "apa": "Fazel, S., Zetterqvist, J., Larsson, H., Långström, N., & Lichtenstein, P. (2014). Antipsychotics, mood stabilisers, and risk of violent crime. The Lancet, 384(9949), 1206-1214. https://doi.org/10.1016/S0140-6736(14)60379-2",
+   "url": "https://doi.org/10.1016/S0140-6736(14)60379-2",
+   "doi": "10.1016/S0140-6736(14)60379-2",
+   "nature": "etude"
+  },
+  "mcginty2013": {
+   "apa": "McGinty, E. E., Webster, D. W., & Barry, C. L. (2013). Effects of news media messages about mass shootings on attitudes toward persons with serious mental illness and public support for gun control policies. American Journal of Psychiatry, 170(5), 494-501. https://doi.org/10.1176/appi.ajp.2013.13010014",
+   "url": "https://doi.org/10.1176/appi.ajp.2013.13010014",
+   "doi": "10.1176/appi.ajp.2013.13010014",
+   "nature": "etude"
+  },
+  "cp1221": {
+   "apa": "Code pénal, article 122-1.",
+   "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000029370748",
+   "doi": null,
+   "nature": "loi",
+   "court": "Code pénal, 122-1",
+   "droit": true
+  },
+  "cp12211": {
+   "apa": "Code pénal, article 122-1-1.",
+   "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045068712",
+   "doi": null,
+   "nature": "loi",
+   "court": "Code pénal, 122-1-1",
+   "droit": true
+  },
+  "cp12212": {
+   "apa": "Code pénal, article 122-1-2.",
+   "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045068714",
+   "doi": null,
+   "nature": "loi",
+   "court": "Code pénal, 122-1-2",
+   "droit": true
+  },
+  "circ2014": {
+   "apa": "Direction des affaires criminelles et des grâces. (2014, 26 septembre). Circulaire JUSD1422849C de présentation de la loi n° 2014-896 du 15 août 2014. Ministère de la Justice.",
+   "url": "https://www.justice.gouv.fr/sites/default/files/migrations/textes/art_pix/JUSD1422849C.pdf",
+   "doi": null,
+   "nature": "page officielle",
+   "court": "Circulaire du 26 septembre 2014",
+   "droit": true
+  },
+  "circ2022": {
+   "apa": "Direction des affaires criminelles et des grâces. (2022, 12 mai). Circulaire JUSD2214206C de présentation de la loi n° 2022-52 du 24 janvier 2022. Ministère de la Justice.",
+   "url": "https://www.justice.gouv.fr/sites/default/files/migrations/portail/bo/2022/20220531/JUSD2214206C.pdf",
+   "doi": null,
+   "nature": "page officielle",
+   "court": "Circulaire du 12 mai 2022",
+   "droit": true
+  },
+  "hanson2009": {
+   "apa": "Hanson, R. K., & Morton-Bourgon, K. E. (2009). The accuracy of recidivism risk assessments for sexual offenders: A meta-analysis of 118 prediction studies. Psychological Assessment, 21(1), 1-21. https://doi.org/10.1037/a0014421",
+   "url": "https://doi.org/10.1037/a0014421",
+   "doi": "10.1037/a0014421",
+   "nature": "meta-analyse"
+  },
+  "fazel2012": {
+   "apa": "Fazel, S., Singh, J. P., Doll, H., & Grann, M. (2012). Use of risk assessment instruments to predict violence and antisocial behaviour in 73 samples involving 24 827 people: Systematic review and meta-analysis. BMJ, 345, e4692. https://doi.org/10.1136/bmj.e4692",
+   "url": "https://doi.org/10.1136/bmj.e4692",
+   "doi": "10.1136/bmj.e4692",
+   "nature": "meta-analyse"
+  },
+  "ogonah2023": {
+   "apa": "Ogonah, M. G. T., Seyedsalehi, A., Whiting, D., & Fazel, S. (2023). Violence risk assessment instruments in forensic psychiatric populations: A systematic review and meta-analysis. The Lancet Psychiatry, 10(10), 780-789. https://doi.org/10.1016/S2215-0366(23)00256-0",
+   "url": "https://doi.org/10.1016/S2215-0366(23)00256-0",
+   "doi": "10.1016/S2215-0366(23)00256-0",
+   "nature": "meta-analyse"
+  },
+  "psc2007": {
+   "apa": "Sécurité publique Canada. (2007). Risk-need-responsivity model for offender assessment and rehabilitation.",
+   "url": "https://www.publicsafety.gc.ca/cnt/rsrcs/pblctns/rsk-nd-rspnsvty/index-en.aspx",
+   "doi": null,
+   "nature": "page officielle",
+   "court": "Sécurité publique Canada, 2007"
+  },
+  "fazel2024": {
+   "apa": "Fazel, S., Hurton, C., Burghart, M., DeLisi, M., & Yu, R. (2024). An updated evidence synthesis on the Risk-Need-Responsivity (RNR) model: Umbrella review and commentary. Journal of Criminal Justice, 92, 102197. https://doi.org/10.1016/j.jcrimjus.2024.102197",
+   "url": "https://doi.org/10.1016/j.jcrimjus.2024.102197",
+   "doi": "10.1016/j.jcrimjus.2024.102197",
+   "nature": "revue"
+  },
+  "beaudry2021": {
+   "apa": "Beaudry, G., Yu, R., Perry, A. E., & Fazel, S. (2021). Effectiveness of psychological interventions in prison to reduce recidivism: A systematic review and meta-analysis of randomised controlled trials. The Lancet Psychiatry, 8(9), 759-773. https://doi.org/10.1016/S2215-0366(21)00170-X",
+   "url": "https://doi.org/10.1016/S2215-0366(21)00170-X",
+   "doi": "10.1016/S2215-0366(21)00170-X",
+   "nature": "meta-analyse"
+  },
+  "laub2001": {
+   "apa": "Laub, J. H., & Sampson, R. J. (2001). Understanding desistance from crime. Crime and Justice, 28, 1-69. https://doi.org/10.1086/652208",
+   "url": "https://doi.org/10.1086/652208",
+   "doi": "10.1086/652208",
+   "nature": "revue"
+  },
+  "cpp1011": {
+   "apa": "Code de procédure pénale, article 10-1-1.",
+   "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054477957",
+   "doi": null,
+   "nature": "loi",
+   "court": "Code de procédure pénale, 10-1-1",
+   "droit": true
+  },
+  "guide_jr": {
+   "apa": "Ministère de la Justice. (2020, mis à jour en 2024). Guide méthodologique de la justice restaurative.",
+   "url": "https://www.justice.gouv.fr/sites/default/files/2023-05/guide_methodologique_justice_restaurative.pdf",
+   "doi": null,
+   "nature": "page officielle",
+   "court": "Ministère de la Justice, 2020",
+   "droit": true
+  },
+  "strang2013": {
+   "apa": "Strang, H., Sherman, L. W., Mayo-Wilson, E., Woods, D. P., & Ariel, B. (2013). Restorative justice conferencing (RJC) using face-to-face meetings of offenders and victims: Effects on offender recidivism and victim satisfaction. A systematic review. Campbell Systematic Reviews, 9(1). https://doi.org/10.4073/csr.2013.12",
+   "url": "https://doi.org/10.4073/csr.2013.12",
+   "doi": "10.4073/csr.2013.12",
+   "nature": "meta-analyse"
+  },
+  "fulham2025": {
+   "apa": "Fulham, L., Blais, J., Rugge, T., & Schultheis, E. A. (2025). The effectiveness of restorative justice programs: A meta-analysis of recidivism and other relevant outcomes. Criminology & Criminal Justice, 25(5), 1486-1512. https://doi.org/10.1177/17488958231215228",
+   "url": "https://doi.org/10.1177/17488958231215228",
+   "doi": "10.1177/17488958231215228",
+   "nature": "meta-analyse"
+  },
+  "piquero2008": {
+   "apa": "Piquero, A. R., Farrington, D. P., Welsh, B. C., Tremblay, R. E., & Jennings, W. G. (2008). Effects of early family/parent training programs on antisocial behavior and delinquency. Campbell Systematic Reviews, 4(1). https://doi.org/10.4073/csr.2008.11",
+   "url": "https://doi.org/10.4073/csr.2008.11",
+   "doi": "10.4073/csr.2008.11",
+   "nature": "meta-analyse"
+  },
+  "stop2021": {
+   "apa": "Santé mentale. (2021, février). Un numéro national pour les auteurs de violences sexuelles.",
+   "url": "https://www.santementale.fr/2021/02/un-numero-national-pour-les-auteurs-de-violences-sexuelles/",
+   "doi": null,
+   "nature": "revue",
+   "court": "Santé mentale, 2021"
+  },
+  "an2023": {
+   "apa": "Assemblée nationale. (2023, 27 juin). Question écrite n° 7951 et réponse du Gouvernement, 16e législature.",
+   "url": "https://www.assemblee-nationale.fr/dyn/16/questions/QANR5L16QE7951.pdf",
+   "doi": null,
+   "nature": "page officielle",
+   "court": "Assemblée nationale, 2023"
+  },
+  "sp_victimes": {
+   "apa": "Service-Public. (2026). Violences conjugales, fiche F12544, vérifiée le 1er décembre 2026. Direction de l’information légale et administrative.",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F12544",
+   "doi": null,
+   "nature": "page officielle",
+   "court": "Service-Public, 2026"
+  },
+  "annuaire116": {
+   "apa": "Service-Public. (2025). 116 006, numéro d’aide aux victimes. Annuaire de l’administration.",
+   "url": "https://lannuaire.service-public.gouv.fr/centres-contact/R167",
+   "doi": null,
+   "nature": "page officielle",
+   "court": "Service-Public, 116 006"
+  },
+  "dworkin2017": {
+   "apa": "Dworkin, E. R., Menon, S. V., Bystrynski, J., & Allen, N. E. (2017). Sexual assault victimization and psychopathology: A review and meta-analysis. Clinical Psychology Review, 56, 65-81. https://doi.org/10.1016/j.cpr.2017.06.002",
+   "url": "https://doi.org/10.1016/j.cpr.2017.06.002",
+   "doi": "10.1016/j.cpr.2017.06.002",
+   "nature": "meta-analyse"
+  },
+  "snook2007": {
+   "apa": "Snook, B., Eastwood, J., Gendreau, P., Goggin, C., & Cullen, R. M. (2007). Taking stock of criminal profiling: A narrative review and meta-analysis. Criminal Justice and Behavior, 34(4), 437-453. https://doi.org/10.1177/0093854806296925",
+   "url": "https://doi.org/10.1177/0093854806296925",
+   "doi": "10.1177/0093854806296925",
+   "nature": "meta-analyse"
+  },
+  "kocsis2010": {
+   "apa": "Kocsis, R. N. (2010). Criminal profiling works and everyone agrees. Journal of Forensic Psychology Practice, 10(3), 224-237. https://doi.org/10.1080/15228930903550574",
+   "url": "https://doi.org/10.1080/15228930903550574",
+   "doi": "10.1080/15228930903550574",
+   "nature": "revue"
+  },
+  "fox2018": {
+   "apa": "Fox, B., & Farrington, D. P. (2018). What have we learned from offender profiling? A systematic review and meta-analysis of 40 years of research. Psychological Bulletin, 144(12), 1247-1274. https://doi.org/10.1037/bul0000170",
+   "url": "https://doi.org/10.1037/bul0000170",
+   "doi": "10.1037/bul0000170",
+   "nature": "meta-analyse"
+  },
+  "mokros2002": {
+   "apa": "Mokros, A., & Alison, L. J. (2002). Is offender profiling possible? Testing the predicted homology of crime scene actions and background characteristics in a sample of rapists. Legal and Criminological Psychology, 7(1), 25-43. https://doi.org/10.1348/135532502168360",
+   "url": "https://doi.org/10.1348/135532502168360",
+   "doi": "10.1348/135532502168360",
+   "nature": "etude"
+  },
+  "snook2008": {
+   "apa": "Snook, B., Cullen, R. M., Bennell, C., Taylor, P. J., & Gendreau, P. (2008). The criminal profiling illusion: What’s behind the smoke and mirrors? Criminal Justice and Behavior, 35(10), 1257-1276. https://doi.org/10.1177/0093854808321528",
+   "url": "https://doi.org/10.1177/0093854808321528",
+   "doi": "10.1177/0093854808321528",
+   "nature": "revue"
+  },
+  "fbi2008": {
+   "apa": "Federal Bureau of Investigation. (2008). Serial murder: Multi-disciplinary perspectives for investigators.",
+   "url": "https://www.fbi.gov/file-repository/stats-services-publications-serial-murder-serial-murder-july-2008-pdf",
+   "doi": null,
+   "nature": "page officielle",
+   "court": "FBI, 2008"
+  },
+  "romer2003": {
+   "apa": "Romer, D., Jamieson, K. H., & Aday, S. (2003). Television news and the cultivation of fear of crime. Journal of Communication, 53(1), 88-104. https://doi.org/10.1111/j.1460-2466.2003.tb03007.x",
+   "url": "https://doi.org/10.1111/j.1460-2466.2003.tb03007.x",
+   "doi": "10.1111/j.1460-2466.2003.tb03007.x",
+   "nature": "etude"
+  },
+  "kortbutler2011": {
+   "apa": "Kort-Butler, L. A., & Sittner Hartshorn, K. J. (2011). Watching the detectives: Crime programming, fear of crime, and attitudes about the criminal justice system. The Sociological Quarterly, 52(1), 36-55. https://doi.org/10.1111/j.1533-8525.2010.01191.x",
+   "url": "https://doi.org/10.1111/j.1533-8525.2010.01191.x",
+   "doi": "10.1111/j.1533-8525.2010.01191.x",
+   "nature": "etude"
+  },
+  "bond2006": {
+   "apa": "Bond, C. F., & DePaulo, B. M. (2006). Accuracy of deception judgments. Personality and Social Psychology Review, 10(3), 214-234. https://doi.org/10.1207/s15327957pspr1003_2",
+   "url": "https://doi.org/10.1207/s15327957pspr1003_2",
+   "doi": "10.1207/s15327957pspr1003_2",
+   "nature": "meta-analyse"
+  },
+  "vrij2019": {
+   "apa": "Vrij, A., Hartwig, M., & Granhag, P. A. (2019). Reading lies: Nonverbal communication and deception. Annual Review of Psychology, 70, 295-317. https://doi.org/10.1146/annurev-psych-010418-103135",
+   "url": "https://doi.org/10.1146/annurev-psych-010418-103135",
+   "doi": "10.1146/annurev-psych-010418-103135",
+   "nature": "revue"
+  },
+  "piquero2016": {
+   "apa": "Piquero, A. R., Jennings, W. G., Diamond, B., Farrington, D. P., Tremblay, R. E., Welsh, B. C., & Reingle Gonzalez, J. M. (2016). A meta-analysis update on the effects of early family/parent training programs on antisocial behavior and delinquency. Journal of Experimental Criminology, 12(2), 229-248. https://doi.org/10.1007/s11292-016-9256-0",
+   "url": "https://doi.org/10.1007/s11292-016-9256-0",
+   "doi": "10.1007/s11292-016-9256-0",
+   "nature": "meta-analyse",
+   "court": "Piquero et al., 2016"
+  },
+  "info3114": {
+   "apa": "Gouvernement français. (s. d.). 3114, le numéro national de prévention du suicide.",
+   "url": "https://www.info.gouv.fr/actualite/3114-le-numero-national-de-prevention-du-suicide",
+   "doi": null,
+   "nature": "page officielle",
+   "court": "info.gouv.fr, 3114"
+  }
+ },
+ "mentions": "Cours écrit pour fenohasina.fr par le Dr Fenohasina. Licence CC BY-NC-SA 4.0 : partage libre avec le nom de l’auteur, sans usage commercial, sous la même licence. Ce cours informe. Il ne remplace ni un avis médical, ni un avis juridique. Les pages de droit n’ont pas encore été relues par un juriste. Elles portent cette mention. Contenu vérifié en décembre 2026.",
+ "juriste": "à relire"
+}
