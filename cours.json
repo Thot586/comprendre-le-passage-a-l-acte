@@ -51,12 +51,13 @@
      "Un message en ligne affirme que la police compte tout."
     ],
     "issue": [
-     "Ce chiffre mesure des faits signalés puis enregistrés.",
-     "Des faits anciens signalés peuvent grossir le total.",
-     "Le message en ligne est faux : beaucoup de victimes se taisent."
+     "Mme L. peut dire : « Les faits enregistrés ont plus que doublé depuis 2016. »",
+     "Elle ajoute aussitôt : « Ce sont des faits signalés, puis enregistrés. »",
+     "Des faits anciens signalés peuvent aussi grossir le total.",
+     "En ligne, elle répond : « Beaucoup de victimes ne disent rien à la police. »"
     ],
     "incertain": [
-     "Ce chiffre seul ne donne pas la part d’une vraie hausse."
+     "Ce chiffre seul ne dit pas quelle part vient de nouveaux faits."
     ]
    },
    "ecrans": [
@@ -269,7 +270,7 @@
      "texte": [
       "Les faits inconnus des services forment le chiffre noir.",
       "Sa taille change beaucoup selon le type de fait.",
-      "La honte n’est pas la seule raison possible.",
+      "La honte n’est pas la seule raison de se taire.",
       "Les violences sexuelles sont très rarement signalées par plainte."
      ],
      "schema": {
@@ -340,6 +341,48 @@
      ]
     }
    ],
+   "pratique": {
+    "titre": "Dans la vraie vie : parler des chiffres et des victimes",
+    "items": [
+     {
+      "moment": "Votre père lit que les violences sexuelles ont plus que doublé. Il s’inquiète pour votre sœur.",
+      "dire": "« Je comprends que ça t’inquiète pour elle. Ce chiffre compte les faits enregistrés par la police et la gendarmerie. Il a fortement monté, mais il ne dit pas à lui seul pourquoi. »",
+      "pourquoi": "Son inquiétude est reçue avant l’explication. Le chiffre n’est ni nié ni gonflé.",
+      "bloque": {
+       "si": "S’il répond que ces chiffres sont truqués :",
+       "alors": "dites ce qu’ils comptent vraiment. Ce sont des faits signalés, puis enregistrés. Certains sont anciens."
+      }
+     },
+     {
+      "moment": "Une amie vous confie : « Il s’est passé quelque chose. Je n’irai pas à la police. »",
+      "dire": "« Je te crois, et je suis là. Beaucoup de victimes ne portent pas plainte, tu n’as pas à te justifier. Si tu veux, le 116 006 peut t’écouter et t’orienter. »",
+      "pourquoi": "Elle est crue, sans question sur les faits. La décision reste la sienne.",
+      "bloque": {
+       "si": "Si elle dit qu’elle est encore en danger :",
+       "alors": "appelez le 17 ou le 112 avec elle. Si parler est impossible, le 114 répond par SMS."
+      }
+     },
+     {
+      "moment": "Après le vol de son sac, une voisine dit : « Un simple délit ? J’exagère ? »",
+      "dire": "« Ça vous a secouée, et avoir encore peur se comprend. Délit, c’est la catégorie prévue par la loi. Ce mot ne mesure pas ce que vous avez vécu. »",
+      "pourquoi": "Sa peur est reconnue d’abord. Le terme juridique est ensuite remis à sa place.",
+      "bloque": {
+       "si": "Si elle dort mal ou n’ose plus sortir :",
+       "alors": "proposez le 116 006 et un rendez-vous avec son médecin."
+      }
+     }
+    ],
+    "sources": [
+     "bilan2025",
+     "interieur2026",
+     "vrs2025",
+     "sp_infractions",
+     "annuaire116",
+     "sp_victimes",
+     "inspq_devoilement",
+     "oms_psp"
+    ]
+   },
    "messages": [
     "La loi distingue contraventions, délits et crimes.",
     "Les chiffres de police ne comptent que les faits connus.",
@@ -435,9 +478,10 @@
      "Sa famille parle de « mauvais sang »."
     ],
     "issue": [
-     "Un début à l’adolescence évoque souvent un parcours limité.",
-     "L’histoire de l’oncle ne permet aucune prédiction.",
-     "Le lien avec le collège et les adultes mérite un soutien."
+     "À sa famille, dites : « Vous êtes inquiets. L’histoire de son oncle ne prédit rien. »",
+     "Expliquez qu’un début à l’adolescence évoque souvent un parcours limité.",
+     "Demandez à D. : « Au collège, qu’est-ce qui te donnerait envie de revenir ? »",
+     "Cherchez ensuite avec D. un adulte sur qui compter."
     ],
     "incertain": [
      "Personne ne peut connaître son parcours à l’avance."
@@ -792,6 +836,46 @@
      ]
     }
    ],
+   "pratique": {
+    "titre": "Dans la vraie vie : parler des causes sans figer personne",
+    "items": [
+     {
+      "moment": "Un voisin cambriolé dit : « Ce petit délinquant, au tribunal, point final. »",
+      "dire": "« Un cambriolage chez soi, je comprends votre colère. Un vol appelle une réponse. Chez des mineurs, des essais montrent que le tribunal n’a pas réduit les délits. »",
+      "pourquoi": "Sa colère est entendue. L’acte est nommé, sans résumer l’adolescent à cet acte.",
+      "bloque": {
+       "si": "S’il répond : « Alors il s’en sort sans rien ? »",
+       "alors": "précisez qu’une orientation hors tribunal reste une réponse. Les essais comparaient ces deux voies, surtout aux États-Unis."
+      }
+     },
+     {
+      "moment": "La mère d’un adolescent interpellé dit : « C’est notre séparation. Tout est de ma faute. »",
+      "dire": "« Vous vous en voulez beaucoup, et c’est lourd à porter. Une séparation peut compter, mais aucune cause unique n’explique un acte. Qui compte encore pour lui, en ce moment ? »",
+      "pourquoi": "La culpabilité est entendue. La question ouvre sur les appuis qui restent.",
+      "bloque": {
+       "si": "Si elle répond qu’il ne parle plus à personne :",
+       "alors": "cherchez avec elle un adulte à solliciter, comme un enseignant ou un médecin."
+      }
+     },
+     {
+      "moment": "Un patient, maltraité dans son enfance, demande : « Je vais devenir comme mon père ? »",
+      "dire": "« Vous avez peur de lui ressembler, et ça se comprend. La maltraitance augmente un peu le risque de violence. Elle ne décide pas pour vous. »",
+      "pourquoi": "Sa peur est accueillie. La réponse ne cache pas le risque et ne le grossit pas.",
+      "bloque": {
+       "si": "S’il craint de frapper quelqu’un ce soir :",
+       "alors": "ne le laissez pas seul. Demandez un avis soignant le jour même. En danger immédiat, appelez le 17 ou le 112."
+      }
+     }
+    ],
+    "sources": [
+     "petrosino2010",
+     "becker_ou",
+     "dodge2003",
+     "costello2020",
+     "fitton2020",
+     "hughes2017"
+    ]
+   },
    "messages": [
     "Plusieurs facteurs se combinent, aucun ne suffit seul.",
     "Chaque théorie éclaire une partie de la question.",
@@ -888,10 +972,11 @@
      "Un voisin dit : « Ces gens finissent toujours violents. »"
     ],
     "issue": [
-     "Parler seul n’est pas un acte violent.",
-     "L’arrêt des soins et l’alcool justifient une aide rapide.",
+     "Au voisin, dites : « Je comprends votre inquiétude, mais parler seul n’est pas violent. »",
+     "À M. R., demandez : « Après ces insultes et ce vol, comment allez-vous ? »",
      "M. R. a aussi besoin de protection.",
-     "Prévenez son équipe de soins. En cas d’urgence médicale, appelez le 15. En cas de danger immédiat, appelez le 17 ou le 112."
+     "Il a arrêté son traitement et boit davantage : prévenez son équipe de soins.",
+     "En cas d’urgence médicale, appelez le 15. En cas de danger immédiat, appelez le 17 ou le 112."
     ],
     "incertain": [
      "Personne ne peut prédire avec certitude son comportement."
@@ -939,7 +1024,7 @@
      "texte": [
       "Avec une schizophrénie, le risque de violence est plus élevé.",
       "La plupart des personnes concernées ne commettent pas de violence.",
-      "Regardez toujours le risque absolu."
+      "Le risque absolu compte les personnes concernées sur 100."
      ],
      "schema": {
       "type": "comparaison",
@@ -988,7 +1073,7 @@
      "texte": [
       "L’usage nocif de substances augmente nettement le risque.",
       "C’est vrai avec ou sans trouble psychotique.",
-      "Une grande part du risque en excès passe par là."
+      "Une grande part du risque supplémentaire passe par cet usage."
      ],
      "schema": {
       "type": "niveaux",
@@ -1073,7 +1158,7 @@
      "titre": "Les soins vont avec moins de violence",
      "texte": [
       "Les soins peuvent réduire le risque de violence.",
-      "L’interruption des soins demande de l’attention.",
+      "Un arrêt des soins est à signaler vite à un soignant.",
       "Ne modifiez jamais un traitement sans avis médical."
      ],
      "schema": {
@@ -1220,6 +1305,48 @@
      ]
     }
    ],
+   "pratique": {
+    "titre": "Dans la vraie vie : répondre à la peur sans stigmatiser",
+    "items": [
+     {
+      "moment": "Une voisine dit : « Il parle tout seul dans l’escalier. J’ai peur pour mes enfants. »",
+      "dire": "« Vous avez peur pour vos enfants, je l’entends. Parler seul n’est pas un acte violent. Qu’est-ce que vous avez vu ou entendu, exactement ? »",
+      "pourquoi": "La peur est reçue. La question sépare les faits de l’impression.",
+      "bloque": {
+       "si": "Si elle rapporte une menace précise :",
+       "alors": "appelez le 17 ou le 112. S’il semble aller très mal, appelez le 15."
+      }
+     },
+     {
+      "moment": "Devant un fait divers, un parent lance : « Les malades mentaux sont dangereux. »",
+      "dire": "« Cette histoire fait peur, c’est vrai. La plupart des personnes avec un trouble psychique ne sont pas violentes. Elles sont aussi très exposées aux violences des autres. »",
+      "pourquoi": "L’émotion est partagée avant la correction. Personne n’est pris de haut.",
+      "bloque": {
+       "si": "Si quelqu’un répond : « Et ceux qui tuent, alors ? »",
+       "alors": "reconnaissez que certaines psychoses augmentent le risque. Surtout avec alcool ou drogues. La plupart restent pourtant non violents."
+      }
+     },
+     {
+      "moment": "Une personne suivie pour une psychose dit : « J’ai été volé. Avec ma maladie, personne ne me croira. »",
+      "dire": "« Je vous crois, et je regrette que ça vous soit arrivé. Avec ou sans maladie, vous avez droit à de l’aide. Voulez-vous qu’on appelle le 116 006 ensemble ? »",
+      "pourquoi": "Sa parole est crue d’emblée. L’aide proposée lui laisse le choix.",
+      "bloque": {
+       "si": "Si la personne qui l’a volé revient ou le menace :",
+       "alors": "appelez le 17 ou le 112. Avec son accord, prévenez aussi son équipe de soins."
+      }
+     }
+    ],
+    "sources": [
+     "has2011",
+     "whiting2021",
+     "whiting2022",
+     "fazel2009",
+     "devries2019",
+     "dean2018",
+     "annuaire116",
+     "inspq_devoilement"
+    ]
+   },
    "messages": [
     "La plupart des personnes avec un trouble psychique ne sont pas violentes.",
     "Alcool et drogues augmentent nettement le risque.",
@@ -1314,9 +1441,10 @@
      "Il se montre très calme et poli pendant l’entretien."
     ],
     "issue": [
+     "Vous pouvez dire à M. T. : « Ce classement ne dit pas ce que vous ferez. »",
      "Un groupe à risque élevé contient des personnes sans récidive.",
      "Son calme en entretien ne prouve rien à lui seul.",
-     "L’emploi et le logement sont des appuis à soutenir."
+     "Demandez : « Pour garder ce travail et ce logement, de quoi avez-vous besoin ? »"
     ],
     "incertain": [
      "Aucun outil ne dit ce que fera M. T."
@@ -1469,8 +1597,7 @@
      "titre": "Sortir de la délinquance prend du temps",
      "texte": [
       "La désistance est le processus qui mène à l’arrêt.",
-      "L’âge compte.",
-      "Un couple stable et un travail stable aussi.",
+      "L’âge compte, tout comme un couple ou un travail stable.",
       "Une nouvelle image de soi joue un rôle."
      ],
      "schema": {
@@ -1676,6 +1803,48 @@
      ]
     }
    ],
+   "pratique": {
+    "titre": "Dans la vraie vie : parler du risque et trouver de l’aide",
+    "items": [
+     {
+      "moment": "Avant sa sortie de prison, un homme dit : « Risque élevé. Autant dire que je vais recommencer. »",
+      "dire": "« Recevoir ce classement, c’est décourageant. Il parle d’un groupe, et beaucoup dans ce groupe ne recommencent pas. Dehors, sur qui ou sur quoi pouvez-vous compter ? »",
+      "pourquoi": "Le découragement est reconnu. La suite porte sur ses appuis réels.",
+      "bloque": {
+       "si": "S’il répond que rien ne l’attend :",
+       "alors": "cherchez avec lui un premier appui avant la sortie, comme un proche ou un logement."
+      }
+     },
+     {
+      "moment": "Un homme confie : « J’ai des pensées sexuelles sur des enfants. Aucun acte. »",
+      "dire": "« C’est très difficile à dire, et vous avez bien fait d’en parler. Des soins existent. La ligne STOP, au 0 806 23 10 63, vous écoute et vous oriente. »",
+      "pourquoi": "Sa démarche est saluée. L’aide est proposée avant tout passage à l’acte.",
+      "bloque": {
+       "si": "S’il dit craindre de passer à l’acte bientôt :",
+       "alors": "ne le laissez pas seul. Organisez un avis soignant le jour même. Si un enfant est en danger, appelez le 17 ou le 112."
+      }
+     },
+     {
+      "moment": "Depuis une agression, une amie dit : « Je ne dors plus. Je voudrais ne plus me réveiller. »",
+      "dire": "« Je te crois, et ce que tu vis est très lourd. Est-ce que tu penses au suicide ? Je reste avec toi, et on peut appeler le 3114 ensemble. »",
+      "pourquoi": "La question sur le suicide est directe. Aucun détail de l’agression n’est demandé.",
+      "bloque": {
+       "si": "Si elle refuse d’appeler :",
+       "alors": "ne la laissez pas seule et trouvez un soignant le jour même. En danger immédiat, appelez le 15 ou le 112."
+      }
+     }
+    ],
+    "sources": [
+     "fazel2012",
+     "laub2001",
+     "stop2021",
+     "an2023",
+     "dworkin2017",
+     "info3114",
+     "inspq_devoilement",
+     "oms_psp"
+    ]
+   },
    "messages": [
     "Un score aide à réfléchir, il ne prédit pas une personne.",
     "Les preuves des programmes sont inégales.",
@@ -1726,7 +1895,7 @@
   {
    "id": "idees-recues",
    "titre": "Les idées reçues résistent mal aux études",
-   "piece": "entretien",
+   "piece": "loupe",
    "objectifs": [
     "Expliquer les limites du profilage.",
     "Situer la rareté des meurtres en série.",
@@ -1770,9 +1939,10 @@
      "Il demande si quelqu’un va le croire."
     ],
     "issue": [
-     "Le regard et l’hésitation ne permettent pas de trancher.",
-     "Le rôle de Mme S. est d’écouter et d’orienter.",
-     "Elle peut lui donner le numéro 116 006."
+     "Mme S. peut dire : « Prenez votre temps, je vous écoute. »",
+     "S’il demande à être cru, elle répond : « Oui, je vous crois. »",
+     "À sa collègue : « Un regard ou une hésitation ne tranchent rien. »",
+     "Elle propose ensuite : « Le 116 006 peut aussi vous écouter et vous orienter. »"
     ],
     "incertain": [
      "Cet échange ne permet pas d’établir les faits."
@@ -2080,6 +2250,47 @@
      ]
     }
    ],
+   "pratique": {
+    "titre": "Dans la vraie vie : écouter et rassurer sans idées reçues",
+    "items": [
+     {
+      "moment": "Un jeune homme raconte son agression, les yeux baissés : « Vous me croyez ? »",
+      "dire": "« Oui, je vous crois. Vous n’êtes pas obligé de me regarder ni de tout raconter. Si vous voulez, le 116 006 peut vous écouter et vous orienter. »",
+      "pourquoi": "Il est cru sans avoir à convaincre. Aucun détail n’est exigé.",
+      "bloque": {
+       "si": "S’il demande si la personne accusée sera condamnée :",
+       "alors": "dites que vous ne pouvez pas le savoir. Le 116 006 peut vous orienter pour les démarches."
+      }
+     },
+     {
+      "moment": "Votre sœur dit : « Depuis ce documentaire, je n’ose plus rentrer seule. »",
+      "dire": "« Ce documentaire t’a secouée, et ta peur est bien là. Les meurtres en série sont très rares : aux États-Unis, moins d’un meurtre sur cent. Qu’est-ce qui t’aiderait à rentrer ce soir ? »",
+      "pourquoi": "La peur n’est pas moquée. Un repère précis précède une solution concrète.",
+      "bloque": {
+       "si": "Si la peur dure et l’empêche de sortir :",
+       "alors": "proposez de laisser ces programmes un moment. Si la gêne reste, un médecin peut aider."
+      }
+     },
+     {
+      "moment": "Un père dit : « Ma fille évite mon regard. Elle ment. »",
+      "dire": "« Vous êtes inquiet, et ce regard baissé vous agace. Un regard fuyant ne prouve pas un mensonge. Vous pourriez lui dire : je m’inquiète, et je t’écoute. »",
+      "pourquoi": "L’inquiétude est reconnue. Un indice peu fiable cesse de servir de preuve.",
+      "bloque": {
+       "si": "S’il répond qu’il connaît sa fille :",
+       "alors": "reconnaissez qu’il la connaît bien. Proposez-lui de reparler avec elle à un moment calme."
+      }
+     }
+    ],
+    "sources": [
+     "vrij2019",
+     "bond2006",
+     "fbi2008",
+     "kortbutler2011",
+     "inspq_devoilement",
+     "oms_psp",
+     "annuaire116"
+    ]
+   },
    "messages": [
     "Le portrait d’un auteur inconnu reste peu fiable.",
     "Les meurtres en série sont rares, même s’ils marquent.",
@@ -2572,6 +2783,20 @@
    "doi": null,
    "nature": "page officielle",
    "court": "info.gouv.fr, 3114"
+  },
+  "inspq_devoilement": {
+   "apa": "Institut national de santé publique du Québec. (2026). Recevoir un dévoilement de violence sexuelle.",
+   "url": "https://www.inspq.qc.ca/violence-sexuelle/devoilement",
+   "doi": null,
+   "nature": "page officielle",
+   "court": "INSPQ, 2026"
+  },
+  "oms_psp": {
+   "apa": "Organisation mondiale de la Santé, War Trauma Foundation, & World Vision International. (2012). Les premiers secours psychologiques : guide pour les acteurs de terrain. Organisation mondiale de la Santé.",
+   "url": "https://www.who.int/europe/fr/publications/i/item/9789241548205",
+   "doi": null,
+   "nature": "recommandation",
+   "court": "OMS, 2012"
   }
  },
  "mentions": "Cours écrit pour fenohasina.fr par le Dr Fenohasina. Licence CC BY-NC-SA 4.0 : partage libre avec le nom de l’auteur, sans usage commercial, sous la même licence. Ce cours informe. Il ne remplace ni un avis médical, ni un avis juridique. Les pages de droit n’ont pas encore été relues par un juriste. Elles portent cette mention. Contenu vérifié en décembre 2026.",

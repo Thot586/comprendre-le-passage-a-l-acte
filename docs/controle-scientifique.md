@@ -324,3 +324,11 @@ Une étude est le plus souvent lue par son résumé. Un texte de loi est souvent
 | Romer utilise une enquête nationale et plus de 2 300 habitants de Philadelphie. | Romer utilise des enquêtes nationales et plus de 2 300 habitants de Philadelphie. | https://doi.org/10.1111/j.1460-2466.2003.tb03007.x |
 | Les images du crime façonnent les peurs | Certaines images du crime accompagnent la peur | https://doi.org/10.1111/j.1533-8525.2010.01191.x (texte entier digitalcommons.unl.edu) |
 | Calcul qui combine les résultats de nombreuses études. | Calcul qui combine les résultats de plusieurs études. | https://doi.org/10.1016/S2215-0366(21)00170-X |
+
+## Ajout du 26 décembre 2026 : les écrans « Dans la vraie vie »
+
+Chaque chapitre a 3 moments avec une phrase à dire. Ces phrases sont les nôtres : aucune étude ne les a testées mot à mot.
+Les sources citées soutiennent les faits et la manière d'écouter. Sources ajoutées :
+
+- INSPQ, 2026 : page lue, sauf la fin. https://www.inspq.qc.ca/violence-sexuelle/devoilement
+- OMS, 2012 : fiche officielle ouverte ; guide lu dans une copie, sauf la fin. https://www.who.int/europe/fr/publications/i/item/9789241548205
