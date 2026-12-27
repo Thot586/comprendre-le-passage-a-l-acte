@@ -1479,8 +1479,8 @@ html.js:not([data-partie=accueil]){scroll-padding-block-end:6rem}
 /* L'accueil : le titre, la recherche, les chapitres et les outils sur un écran. ecran.css donne la hauteur. */
 .vue.couv{padding-top:0;padding-bottom:32px}
 .couv .ec-premier{--ec-image-haute:38rem;padding:clamp(6px,2.4vh,36px) 0 clamp(4px,1.2vh,20px);gap:clamp(8px,2.2vh,32px)}
-.tete{display:grid;gap:clamp(8px,1.6vh,24px)}
-.couv h1{font-size:clamp(1.7rem,min(3.3vw,6.2vh),4.5rem)}
+.tete{display:grid;grid-template-columns:minmax(0,1fr);gap:clamp(8px,1.6vh,24px)}
+.couv h1{overflow-wrap:anywhere;font-size:clamp(1.7rem,min(3.3vw,6.2vh),4.5rem)}
 .couv .suite{font-size:.66em;margin-top:.1em}
 .couv .sous{margin-top:.35em}
 .entrer{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
@@ -1645,7 +1645,7 @@ mark{background:color-mix(in srgb,var(--lx-laiton-vif) 38%,transparent);color:in
 /* L'accueil a sa touche « Commencer » : ni les 2 touches ni le rang. */
 html.js[data-partie=accueil] :is(.pas,.rang){display:none}
 /* Texte très agrandi au téléphone : les liens passent sur leur rangée, les blocs s'empilent, rien n'est coupé. */
-@media (max-width:18em){body{overflow-wrap:anywhere}.barre{flex-wrap:wrap;justify-content:space-between}.entrer{flex-direction:column;align-items:stretch}.entrer .cherchefaux{flex:none;width:100%}.ec-premier .ec-image{display:none}.ec-premier .ec-grille[data-n]>a.ec-carte{grid-template-columns:minmax(0,1fr)}.ec-texte{font-size:1rem}.outils{grid-template-columns:minmax(0,1fr)!important}.pas .ou{display:none}h1,h2,.couv h1{font-size:1.4rem}th,td{padding-right:.3em}}
+@media (max-width:18em){body{overflow-wrap:anywhere}.barre{flex-wrap:wrap;justify-content:space-between}.entrer{flex-direction:column;align-items:stretch}.entrer .cherchefaux{flex:none;width:100%}.ec-premier .ec-image{display:none}.ec-premier .ec-grille[data-n]>a.ec-carte{grid-template-columns:minmax(0,1fr)}.ec-texte{font-size:1rem}.outils{grid-template-columns:minmax(0,1fr)!important}.pas .ou{display:none}h1,h2,.couv h1{overflow-wrap:anywhere;font-size:1.4rem}th,td{padding-right:.3em}}
 /* Écran court : téléphone couché. */
 @media (max-height:480px){.pas{gap:10px}:is(#lx,.luxe) .pas .lx-touche{min-width:56px}:is(#lx,.luxe) .pas .lx-touche--pleine{min-width:76px}.vue{padding-top:14px;padding-bottom:1.5rem}.pas{position:static;justify-content:flex-end;padding:0 max(16px,env(safe-area-inset-right)) max(16px,env(safe-area-inset-bottom));box-shadow:none}html.js:not([data-partie=accueil]){scroll-padding-block-end:0}:is(#lx,.luxe) .pas .lx-touche{min-height:44px}:is(#lx,.luxe) .pas .lx-touche--pleine{min-height:48px}.vue.couv{padding-top:0}}
 @media (prefers-contrast:more){.luxe{--encre-3:var(--encre)}.barre,.quoi,.trouve li a,.plan .fenetre-tete,.plan details ul,.tab tr,td{border-color:var(--encre)}}
