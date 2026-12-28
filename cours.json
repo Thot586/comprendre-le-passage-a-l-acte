@@ -1057,7 +1057,7 @@
      ],
      "schema": {
       "type": "comparaison",
-      "titre": "Risque sur 35 ans, études de registres",
+      "titre": "Violences relevées dans des registres, jusqu’à 35 ans",
       "colonnes": [
        {
         "titre": "Hommes avec schizophrénie",
@@ -1080,6 +1080,7 @@
       "texte": [
        "Le risque relatif compare deux groupes. Le risque absolu compte les personnes concernées.",
        "Whiting réunit 24 études de 15 pays, avec 51 309 personnes.",
+       "Les proportions viennent d’un sous-groupe d’études de registres.",
        "Le rapport des cotes est de 4,5 chez les hommes et 10,2 chez les femmes.",
        "Chez les femmes, le rapport est plus haut, mais le risque absolu plus bas."
       ]
@@ -1409,14 +1410,14 @@
      ]
     },
     {
-     "question": "Sur 35 ans, combien d’hommes avec schizophrénie commettent des violences ?",
+     "question": "Dans les registres analysés, combien d’hommes avec schizophrénie ont commis des violences ?",
      "choix": [
-      "Un homme sur dix environ",
+      "Environ un homme sur deux",
       "Moins d’un sur quatre",
       "Environ trois hommes sur quatre"
      ],
      "bonne": 1,
-     "explication": "La plupart n’en commettent pas.",
+     "explication": "Moins d’un sur quatre dans ce sous-groupe de l’étude de Whiting. Le suivi allait jusqu’à 35 ans.",
      "sources": [
       "whiting2022"
      ]
@@ -1615,7 +1616,8 @@
        "En 2024, Fazel réunit 26 méta-analyses : le soutien aux principes est inégal.",
        "La revue relève un possible biais d’auteur et des études primaires faibles.",
        "Beaudry réunit 29 essais en prison, avec 9 443 personnes.",
-       "Sans les petites études, la baisse de la récidive n’est plus significative.",
+       "Sans les petits essais, la baisse de récidive devient incertaine.",
+       "Le rapport des cotes est de 0,87, avec un intervalle de confiance à 95 % de 0,68 à 1,11.",
        "Les communautés thérapeutiques paraissent utiles, sur 2 études seulement."
       ]
      },
@@ -1905,14 +1907,14 @@
      ]
     },
     {
-     "question": "Que montre Beaudry sur les programmes en prison ?",
+     "question": "Que montre Beaudry sans les petits essais menés en prison ?",
      "choix": [
-      "L’effet disparaît sans les petites études",
+      "La baisse de récidive devient incertaine",
       "L’effet augmente quand les petites études sont retirées",
       "L’effet varie surtout selon le pays étudié"
      ],
      "bonne": 0,
-     "explication": "Les petites études gonflaient l’effet moyen.",
+     "explication": "L’intervalle de confiance inclut 1. Les résultats restent compatibles avec une baisse.",
      "sources": [
       "beaudry2021"
      ]
