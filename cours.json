@@ -15,19 +15,19 @@
    ],
    "vrai_faux": [
     {
-     "affirmation": "Les chiffres de la police comptent toutes les infractions.",
-     "reponse": false,
-     "explication": "Ils comptent les faits enregistrés. Un fait jamais signalé n’y figure pas.",
-     "sources": [
-      "bilan2025"
-     ]
-    },
-    {
      "affirmation": "Une contravention ne peut pas envoyer en prison.",
      "reponse": true,
      "explication": "Elle expose à une amende, pas à la prison.",
      "sources": [
       "sp_infractions"
+     ]
+    },
+    {
+     "affirmation": "Les chiffres de la police comptent toutes les infractions.",
+     "reponse": false,
+     "explication": "Ils comptent les faits enregistrés. Un fait jamais signalé n’y figure pas.",
+     "sources": [
+      "bilan2025"
      ]
     },
     {
@@ -58,6 +58,14 @@
     ],
     "incertain": [
      "Ce chiffre seul ne dit pas quelle part vient de nouveaux faits."
+    ],
+    "titre": "Mme L. lit un chiffre sur les violences sexuelles",
+    "question_suite": "Le chiffre permet-il de compter les violences commises cette année ?",
+    "activite": "Récrire le titre en nommant ce qui a été compté. Indiquer ensuite une limite de ce chiffre.",
+    "piste": "Le chiffre porte sur des victimes enregistrées. Les faits anciens peuvent aussi être signalés au cours de l’année.",
+    "sources": [
+     "bilan2025",
+     "vrs2025"
     ]
    },
    "ecrans": [
@@ -405,9 +413,9 @@
     {
      "question": "Qu’est-ce que le chiffre noir ?",
      "choix": [
-      "Les faits inconnus des services",
-      "Les crimes commis la nuit",
-      "Le budget de la police"
+      "Les infractions dont la police et la gendarmerie n’ont pas connaissance",
+      "Les faits enregistrés sans suite judiciaire",
+      "Les faits jugés sans peine d’emprisonnement"
      ],
      "bonne": 0,
      "explication": "Ces faits n’apparaissent pas dans les chiffres de police.",
@@ -418,9 +426,9 @@
     {
      "question": "Que recueille une enquête de victimation ?",
      "choix": [
-      "Les jugements des tribunaux",
-      "Les faits subis et déclarés",
-      "Le nombre de prisons"
+      "Les jugements rendus dans les tribunaux",
+      "Les faits subis racontés par les personnes interrogées",
+      "Les infractions enregistrées par la police"
      ],
      "bonne": 1,
      "explication": "Elle interroge directement la population.",
@@ -428,7 +436,9 @@
       "vrs2025"
      ]
     }
-   ]
+   ],
+   "question": "Que comptent les statistiques sur les violences ?",
+   "reprise": "Choisir un chiffre du chapitre. Préciser qui l’a produit, son objet et sa limite."
   },
   {
    "id": "causes",
@@ -449,9 +459,9 @@
      ]
     },
     {
-     "affirmation": "Une disposition biologique décide seule du parcours d’une personne.",
-     "reponse": false,
-     "explication": "Selon le modèle biopsychosocial, les expériences de vie modifient le risque.",
+     "affirmation": "Les expériences de vie modifient le risque.",
+     "reponse": true,
+     "explication": "Le modèle biopsychosocial fait une place aux expériences de vie.",
      "sources": [
       "dodge2003"
      ]
@@ -485,6 +495,14 @@
     ],
     "incertain": [
      "Personne ne peut connaître son parcours à l’avance."
+    ],
+    "titre": "D. a commis un vol avec des camarades",
+    "question_suite": "Quelles pistes explorer avec D. à partir de son parcours ?",
+    "activite": "Choisir dans le récit une difficulté vécue par D. Formuler une question qui permet d’explorer un appui.",
+    "piste": "L’absence de problème de conduite connu avant 14 ans resitue le vol. L’histoire de son oncle ne prédit rien.",
+    "sources": [
+     "moffitt1993",
+     "moffitt2018"
     ]
    },
    "ecrans": [
@@ -885,9 +903,9 @@
     {
      "question": "Selon la méta-analyse de Pratt, quel lien est fort ?",
      "choix": [
-      "La simple imitation",
+      "L’imitation de gestes observés",
       "Les fréquentations délinquantes",
-      "Les récompenses reçues"
+      "Les récompenses obtenues après les actes"
      ],
      "bonne": 1,
      "explication": "Les fréquentations et les attitudes ressortent nettement.",
@@ -898,9 +916,9 @@
     {
      "question": "Que réunit la théorie des activités routinières ?",
      "choix": [
-      "Auteur motivé, cible, aucune protection",
-      "Gène, famille, école",
-      "Police, juge, prison"
+      "Auteur motivé, cible, protection absente",
+      "Prédisposition, famille, école",
+      "Gravité du fait, réponse pénale, durée de la peine"
      ],
      "bonne": 0,
      "explication": "La situation permet ou non le passage à l’acte.",
@@ -911,9 +929,9 @@
     {
      "question": "Chez Moffitt, quel parcours est le plus fréquent ?",
      "choix": [
-      "Persistant dès l’enfance",
-      "Jamais aucune infraction",
-      "Limité à l’adolescence"
+      "Persistant depuis les premières années de l’enfance",
+      "Commençant après l’entrée dans la vie adulte",
+      "Limité principalement aux années de l’adolescence"
      ],
      "bonne": 2,
      "explication": "Le parcours persistant est décrit comme rare.",
@@ -921,7 +939,9 @@
       "moffitt2018"
      ]
     }
-   ]
+   ],
+   "question": "Comment comprendre un acte sans prédire un parcours ?",
+   "reprise": "Écrire une question sur une difficulté actuelle. En écrire une autre sur un appui possible."
   },
   {
    "id": "troubles",
@@ -942,20 +962,20 @@
      ]
     },
     {
+     "affirmation": "Les personnes avec une psychose sont plus souvent victimes de violences.",
+     "reponse": true,
+     "explication": "Les études trouvent un risque nettement plus élevé qu’en population générale.",
+     "sources": [
+      "devries2019"
+     ]
+    },
+    {
      "affirmation": "Un discernement altéré supprime toute peine.",
      "reponse": false,
      "explication": "La personne reste punissable. La prison prévue est en principe réduite.",
      "sources": [
       "cp1221",
       "circ2014"
-     ]
-    },
-    {
-     "affirmation": "Les personnes avec une psychose sont plus souvent victimes de violences.",
-     "reponse": true,
-     "explication": "Les études trouvent un risque nettement plus élevé qu’en population générale.",
-     "sources": [
-      "devries2019"
      ]
     }
    ],
@@ -980,6 +1000,15 @@
     ],
     "incertain": [
      "Personne ne peut prédire avec certitude son comportement."
+    ],
+    "titre": "Des voisins s’inquiètent pour M. R.",
+    "question_suite": "Que faudrait-il évaluer avec M. R. après ces nouvelles informations ?",
+    "activite": "Distinguer ce que les voisins observent, ce que M. R. a subi et ce qui a changé récemment.",
+    "piste": "Parler seul ne constitue pas un acte violent. M. R. a subi une agression et sa situation a changé.",
+    "sources": [
+     "has2011",
+     "dean2018",
+     "lagerberg2025"
     ]
    },
    "ecrans": [
@@ -1028,7 +1057,7 @@
      ],
      "schema": {
       "type": "comparaison",
-      "titre": "Risque sur 35 ans, études de registres",
+      "titre": "Violences relevées dans des registres, jusqu’à 35 ans",
       "colonnes": [
        {
         "titre": "Hommes avec schizophrénie",
@@ -1051,6 +1080,7 @@
       "texte": [
        "Le risque relatif compare deux groupes. Le risque absolu compte les personnes concernées.",
        "Whiting réunit 24 études de 15 pays, avec 51 309 personnes.",
+       "Les proportions viennent d’un sous-groupe d’études de registres.",
        "Le rapport des cotes est de 4,5 chez les hommes et 10,2 chez les femmes.",
        "Chez les femmes, le rapport est plus haut, mais le risque absolu plus bas."
       ]
@@ -1369,9 +1399,9 @@
     {
      "question": "Discernement aboli : que prévoit la loi ?",
      "choix": [
-      "Une peine doublée",
-      "Une peine réduite d’un tiers",
-      "Aucune responsabilité pénale"
+      "Une peine assortie d’une obligation de soins",
+      "Une réduction d’un tiers de la peine encourue",
+      "L’absence de responsabilité pénale"
      ],
      "bonne": 2,
      "explication": "La réduction d’un tiers concerne l’altération.",
@@ -1380,19 +1410,21 @@
      ]
     },
     {
-     "question": "Sur 35 ans, combien d’hommes avec schizophrénie commettent des violences ?",
+     "question": "Dans les registres analysés, combien d’hommes avec schizophrénie ont commis des violences ?",
      "choix": [
-      "Presque tous",
+      "Environ un homme sur deux",
       "Moins d’un sur quatre",
-      "Trois sur quatre"
+      "Environ trois hommes sur quatre"
      ],
      "bonne": 1,
-     "explication": "La plupart n’en commettent pas.",
+     "explication": "Moins d’un sur quatre dans ce sous-groupe de l’étude de Whiting. Le suivi allait jusqu’à 35 ans.",
      "sources": [
       "whiting2022"
      ]
     }
-   ]
+   ],
+   "question": "Que faut-il regarder pour évaluer la situation d’une personne ?",
+   "reprise": "Reprendre le cas et formuler une question sur la sécurité vécue par M. R. depuis l’agression."
   },
   {
    "id": "prevenir",
@@ -1404,14 +1436,6 @@
     "Citer deux appuis pour sortir de la délinquance."
    ],
    "vrai_faux": [
-    {
-     "affirmation": "La plupart des personnes à faible risque restent sans violence.",
-     "reponse": true,
-     "explication": "La méta-analyse de 2012 trouve 91 sur 100.",
-     "sources": [
-      "fazel2012"
-     ]
-    },
     {
      "affirmation": "Un score de risque élevé annonce une récidive certaine.",
      "reponse": false,
@@ -1426,6 +1450,14 @@
      "explication": "Elle reste distincte de la procédure pénale.",
      "sources": [
       "guide_jr"
+     ]
+    },
+    {
+     "affirmation": "La plupart des personnes à faible risque restent sans violence.",
+     "reponse": true,
+     "explication": "La méta-analyse de 2012 trouve 91 sur 100.",
+     "sources": [
+      "fazel2012"
      ]
     }
    ],
@@ -1448,6 +1480,15 @@
     ],
     "incertain": [
      "Aucun outil ne dit ce que fera M. T."
+    ],
+    "titre": "Un outil classe M. T. à risque élevé",
+    "question_suite": "Comment tenir compte à la fois du classement et de ses appuis ?",
+    "activite": "Expliquer le classement en une phrase. Proposer une question sur le travail ou le logement.",
+    "piste": "Le résultat porte sur un groupe. Le travail et l’hébergement sont des appuis à discuter avec M. T.",
+    "sources": [
+     "fazel2012",
+     "ogonah2023",
+     "laub2001"
     ]
    },
    "ecrans": [
@@ -1575,7 +1616,8 @@
        "En 2024, Fazel réunit 26 méta-analyses : le soutien aux principes est inégal.",
        "La revue relève un possible biais d’auteur et des études primaires faibles.",
        "Beaudry réunit 29 essais en prison, avec 9 443 personnes.",
-       "Sans les petites études, la baisse de la récidive n’est plus significative.",
+       "Sans les petits essais, la baisse de récidive devient incertaine.",
+       "Le rapport des cotes est de 0,87, avec un intervalle de confiance à 95 % de 0,68 à 1,11.",
        "Les communautés thérapeutiques paraissent utiles, sur 2 études seulement."
       ]
      },
@@ -1854,9 +1896,9 @@
     {
      "question": "Que combine le jugement professionnel structuré ?",
      "choix": [
-      "Deux avis libres",
-      "Une grille et un avis",
-      "Un vote du public"
+      "Deux entretiens menés sans grille",
+      "Une grille structurée et un avis professionnel",
+      "Le calcul d’un score sans avis clinique"
      ],
      "bonne": 1,
      "explication": "La grille guide, le professionnel conclut.",
@@ -1865,23 +1907,23 @@
      ]
     },
     {
-     "question": "Que montre Beaudry sur les programmes en prison ?",
+     "question": "Que montre Beaudry sans les petits essais menés en prison ?",
      "choix": [
-      "L’effet s’efface sans les petites études",
-      "Ils réussissent tous",
-      "Aucun n’a été étudié"
+      "La baisse de récidive devient incertaine",
+      "L’effet augmente quand les petites études sont retirées",
+      "L’effet varie surtout selon le pays étudié"
      ],
      "bonne": 0,
-     "explication": "Les petites études gonflaient l’effet moyen.",
+     "explication": "L’intervalle de confiance inclut 1. Les résultats restent compatibles avec une baisse.",
      "sources": [
       "beaudry2021"
      ]
     },
     {
-     "question": "Quel numéro aide les victimes d’infractions ?",
+     "question": "Quel numéro est dédié à l’aide aux victimes d’infractions ?",
      "choix": [
-      "Le 112 seulement",
-      "Aucun numéro",
+      "Le 112",
+      "Le 119",
       "Le 116 006"
      ],
      "bonne": 2,
@@ -1890,7 +1932,9 @@
       "annuaire116"
      ]
     }
-   ]
+   ],
+   "question": "Que permet un classement du risque avant une sortie de prison ?",
+   "reprise": "Reprendre une classification du chapitre et expliquer en une phrase ce qu’elle permet de dire."
   },
   {
    "id": "idees-recues",
@@ -1903,19 +1947,19 @@
    ],
    "vrai_faux": [
     {
-     "affirmation": "Un regard fuyant prouve qu’une personne ment.",
-     "reponse": false,
-     "explication": "Les indices du comportement sont faibles et peu fiables.",
-     "sources": [
-      "vrij2019"
-     ]
-    },
-    {
      "affirmation": "Relier des faits à un même auteur donne des résultats encourageants.",
      "reponse": true,
      "explication": "Une revue trouve une précision moyenne à forte.",
      "sources": [
       "fox2018"
+     ]
+    },
+    {
+     "affirmation": "Un regard fuyant prouve qu’une personne ment.",
+     "reponse": false,
+     "explication": "Les indices du comportement sont faibles et peu fiables.",
+     "sources": [
+      "vrij2019"
      ]
     },
     {
@@ -1946,6 +1990,14 @@
     ],
     "incertain": [
      "Cet échange ne permet pas d’établir les faits."
+    ],
+    "titre": "Un jeune homme hésite en racontant une agression",
+    "question_suite": "Que peut faire Mme S. quand le jeune homme hésite ?",
+    "activite": "Écrire une phrase pour accueillir son récit. Repérer ce qui relève de l’observation et ce qui relève de l’interprétation.",
+    "piste": "Le regard détourné est observé. L’interprétation de la collègue ne permet pas de trancher la véracité du récit.",
+    "sources": [
+     "bond2006",
+     "vrij2019"
     ]
    },
    "ecrans": [
@@ -2301,7 +2353,7 @@
      "question": "En moyenne, combien de jugements sur le mensonge sont justes ?",
      "choix": [
       "Environ 90 sur 100",
-      "Presque tous",
+      "Environ 30 sur 100",
       "Environ 54 sur 100"
      ],
      "bonne": 2,
@@ -2313,9 +2365,9 @@
     {
      "question": "Selon le FBI, quelle part des meurtres est en série ?",
      "choix": [
-      "Environ la moitié",
+      "Environ 10 sur 100",
       "Moins d’un sur 100",
-      "Environ un sur dix"
+      "Environ 50 sur 100"
      ],
      "bonne": 1,
      "explication": "Ces affaires sont rares mais très médiatisées.",
@@ -2326,9 +2378,9 @@
     {
      "question": "Qu’a observé l’étude de Mokros et Alison ?",
      "choix": [
-      "Pas de lien attendu entre actes et profils",
-      "Des actes proches, des auteurs proches",
-      "Un profil unique pour tous"
+      "Le lien attendu entre actes et profils d’auteurs ne ressort pas des données",
+      "Des actes proches désignent des auteurs aux traits proches",
+      "Les actes permettent de distinguer des profils d’âge différents"
      ],
      "bonne": 0,
      "explication": "L’âge, la situation sociale et le casier ne suivaient pas les actes.",
@@ -2336,7 +2388,9 @@
       "mokros2002"
      ]
     }
-   ]
+   ],
+   "question": "Que peut indiquer un regard détourné pendant un récit ?",
+   "reprise": "Expliquer ce que vous avez observé. Préparer une réponse qui laisse à la personne le temps de raconter."
   }
  ],
  "glossaire": {
