@@ -54,7 +54,7 @@
      "Mme L. peut dire : « Les faits enregistrés ont plus que doublé depuis 2016. »",
      "Elle ajoute aussitôt : « Ce sont des faits signalés, puis enregistrés. »",
      "Des faits anciens signalés peuvent aussi grossir le total.",
-     "En ligne, elle répond : « Beaucoup de victimes ne disent rien à la police. »"
+     "Elle répond en ligne : « Beaucoup de victimes ne préviennent pas la police. »"
     ],
     "incertain": [
      "Ce chiffre seul ne dit pas quelle part vient de nouveaux faits."
@@ -205,7 +205,7 @@
       ]
      },
      "detail": {
-      "titre": "Ce qui fait bouger un chiffre sans nouveau crime",
+      "titre": "Pourquoi le chiffre peut augmenter sans nouveau crime",
       "texte": [
        "Le service statistique du ministère de l’Intérieur s’appelle le SSMSI.",
        "Il explique que les chiffres reflètent aussi l’activité des services.",
@@ -358,7 +358,7 @@
       "pourquoi": "Son inquiétude est reçue avant l’explication. Le chiffre n’est ni nié ni gonflé.",
       "bloque": {
        "si": "S’il répond que ces chiffres sont truqués :",
-       "alors": "dites ce qu’ils comptent vraiment. Ce sont des faits signalés, puis enregistrés. Certains sont anciens."
+       "alors": "préciser que les services comptent les faits signalés puis enregistrés. Certains sont anciens."
       }
      },
      {
@@ -488,7 +488,7 @@
      "Sa famille parle de « mauvais sang »."
     ],
     "issue": [
-     "À sa famille, dites : « Vous êtes inquiets. L’histoire de son oncle ne prédit rien. »",
+     "À sa famille : « Vous êtes inquiets. L’histoire de son oncle ne prédit rien. »",
      "Expliquez qu’un début à l’adolescence évoque souvent un parcours limité.",
      "Demandez à D. : « Au collège, qu’est-ce qui te donnerait envie de revenir ? »",
      "Cherchez ensuite avec D. un adulte sur qui compter."
@@ -872,11 +872,11 @@
       "pourquoi": "La culpabilité est entendue. La question ouvre sur les appuis qui restent.",
       "bloque": {
        "si": "Si elle répond qu’il ne parle plus à personne :",
-       "alors": "cherchez avec elle un adulte à solliciter, comme un enseignant ou un médecin."
+       "alors": "chercher avec elle un adulte à solliciter, enseignant ou médecin par exemple."
       }
      },
      {
-      "moment": "Un patient, maltraité dans son enfance, demande : « Je vais devenir comme mon père ? »",
+      "moment": "Un patient a subi des violences dans son enfance. Il demande : « Je vais devenir comme mon père ? »",
       "dire": "« Vous avez peur de lui ressembler, et ça se comprend. La maltraitance augmente un peu le risque de violence. Elle ne décide pas pour vous. »",
       "pourquoi": "Sa peur est accueillie. La réponse ne cache pas le risque et ne le grossit pas.",
       "bloque": {
@@ -992,10 +992,10 @@
      "Un voisin dit : « Ces gens finissent toujours violents. »"
     ],
     "issue": [
-     "Au voisin, dites : « Je comprends votre inquiétude, mais parler seul n’est pas violent. »",
+     "Au voisin : « Je comprends votre inquiétude, mais parler seul n’est pas violent. »",
      "À M. R., demandez : « Après ces insultes et ce vol, comment allez-vous ? »",
      "M. R. a aussi besoin de protection.",
-     "Il a arrêté son traitement et boit davantage : prévenez son équipe de soins.",
+     "Il a arrêté son traitement et boit davantage. Prévenir son équipe de soins.",
      "En cas d’urgence médicale, appelez le 15. En cas de danger immédiat, appelez le 17 ou le 112."
     ],
     "incertain": [
@@ -1424,7 +1424,7 @@
     }
    ],
    "question": "Que faut-il regarder pour évaluer la situation d’une personne ?",
-   "reprise": "Reprendre le cas et formuler une question sur la sécurité vécue par M. R. depuis l’agression."
+   "reprise": "Comment demander à M. R. s’il se sent en sécurité depuis l’agression ?"
   },
   {
    "id": "prevenir",
@@ -1664,7 +1664,7 @@
      "critique": {
       "force": 2,
       "texte": [
-       "C’est une revue narrative, pas une méta-analyse.",
+       "Les auteurs résument les études sans faire de méta-analyse.",
        "Ces facteurs accompagnent l’arrêt sans le garantir.",
        "Un emploi ou un couple ne se prescrivent pas."
       ]
@@ -1854,7 +1854,7 @@
       "pourquoi": "Le découragement est reconnu. La suite porte sur ses appuis réels.",
       "bloque": {
        "si": "S’il répond que rien ne l’attend :",
-       "alors": "cherchez avec lui un premier appui avant la sortie, comme un proche ou un logement."
+       "alors": "chercher avec lui un appui avant la sortie. Un proche ou un logement peut l’aider."
       }
      },
      {
@@ -1934,7 +1934,7 @@
     }
    ],
    "question": "Que permet un classement du risque avant une sortie de prison ?",
-   "reprise": "Reprendre une classification du chapitre et expliquer en une phrase ce qu’elle permet de dire."
+   "reprise": "Choisir une classification du chapitre. Que permet-elle de dire en une phrase ?"
   },
   {
    "id": "idees-recues",
@@ -1986,7 +1986,7 @@
      "Mme S. peut dire : « Prenez votre temps, je vous écoute. »",
      "S’il demande à être cru, elle répond : « Oui, je vous crois. »",
      "À sa collègue : « Un regard ou une hésitation ne tranchent rien. »",
-     "Elle propose ensuite : « Le 116 006 peut aussi vous écouter et vous orienter. »"
+     "Elle ajoute : « Le 116 006 peut vous écouter et vous orienter. »"
     ],
     "incertain": [
      "Cet échange ne permet pas d’établir les faits."
@@ -1994,7 +1994,7 @@
     "titre": "Un jeune homme hésite en racontant une agression",
     "question_suite": "Que peut faire Mme S. quand le jeune homme hésite ?",
     "activite": "Écrire une phrase pour accueillir son récit. Repérer ce qui relève de l’observation et ce qui relève de l’interprétation.",
-    "piste": "Le regard détourné est observé. L’interprétation de la collègue ne permet pas de trancher la véracité du récit.",
+    "piste": "Le regard détourné est observé. L’avis de la collègue ne suffit pas pour vérifier le récit.",
     "sources": [
      "bond2006",
      "vrij2019"
@@ -2033,7 +2033,7 @@
       "texte": [
        "Dans la première, profileurs et enquêteurs expérimentés ne dépassent pas les autres sur les détails.",
        "Ils font un peu mieux sur le portrait d’ensemble.",
-       "Dans la seconde, les profileurs déclarés font mieux sur plusieurs points, pas sur les actes.",
+       "Dans la seconde, les profileurs déclarés font mieux sur plusieurs points. Cet avantage ne concerne pas les actes.",
        "Les auteurs soulignent les faiblesses des études."
       ]
      },
@@ -2089,7 +2089,7 @@
       "force": 3,
       "texte": [
        "La revue est large.",
-       "Le résultat chiffré concerne le rapprochement d’affaires, pas le portrait.",
+       "Les chercheurs ont chiffré la réussite du rapprochement d’affaires. Ils n’ont pas évalué le portrait avec ce chiffre.",
        "Une bonne statistique ne suffit pas à désigner une personne."
       ]
      },
@@ -2175,7 +2175,7 @@
      "critique": {
       "force": 1,
       "texte": [
-       "C’est une analyse argumentée, pas une expérience.",
+       "Les auteurs développent leurs arguments sans mener d’expérience.",
        "Elle reflète la position critique de ses auteurs."
       ]
      },
@@ -2209,7 +2209,7 @@
      "critique": {
       "force": 1,
       "texte": [
-       "Ce rapport réunit des avis d’experts, pas une étude chiffrée.",
+       "Ce rapport réunit des avis d’experts. Il ne présente aucune étude chiffrée.",
        "Il concerne les États-Unis et date de la fin des années 2000.",
        "Les définitions des meurtres en série varient."
       ]
@@ -2311,7 +2311,7 @@
       "pourquoi": "Il est cru sans avoir à convaincre. Aucun détail n’est exigé.",
       "bloque": {
        "si": "S’il demande si la personne accusée sera condamnée :",
-       "alors": "dites que vous ne pouvez pas le savoir. Le 116 006 peut vous orienter pour les démarches."
+       "alors": "expliquer que vous ne pouvez pas le savoir. Le 116 006 peut vous orienter pour les démarches."
       }
      },
      {
@@ -2378,7 +2378,7 @@
     {
      "question": "Qu’a observé l’étude de Mokros et Alison ?",
      "choix": [
-      "Le lien attendu entre actes et profils d’auteurs ne ressort pas des données",
+      "Les données ne confirment pas le lien attendu entre actes et profils",
       "Des actes proches désignent des auteurs aux traits proches",
       "Les actes permettent de distinguer des profils d’âge différents"
      ],
